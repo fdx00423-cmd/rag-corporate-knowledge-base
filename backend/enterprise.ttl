@@ -1,0 +1,385 @@
+@prefix : <urn:enterprise-kb:v1:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:enterprise-kb:v1> a owl:Ontology ;
+    rdfs:label "企业业务本体"@zh ; owl:versionInfo "3.2.0" .
+
+:BusinessProcess a owl:Class ; rdfs:label "制度业务流程"@zh .
+:ProcessStep a owl:Class ; rdfs:label "业务环节"@zh .
+:CheckRule a owl:Class ; rdfs:label "核对规则"@zh .
+:ProcessTopic a owl:Class ; rdfs:label "业务主题"@zh .
+:processDocument a owl:ObjectProperty ; rdfs:label "依据文件"@zh ;
+    rdfs:domain :BusinessProcess ; rdfs:range :Document .
+:processUnit a owl:ObjectProperty ; rdfs:label "组织业务对象"@zh ;
+    rdfs:domain :BusinessProcess ; rdfs:range :BusinessEntity .
+:processDepartment a owl:ObjectProperty ; rdfs:label "制度适用部门"@zh ;
+    rdfs:domain :BusinessProcess ; rdfs:range :Department ;
+    owl:propertyChainAxiom ( :processDocument :documentDepartment ) .
+:processStamp a owl:DatatypeProperty ; rdfs:label "流程版本摘要"@zh ;
+    rdfs:domain :BusinessProcess ; rdfs:range xsd:string .
+:stepProcess a owl:ObjectProperty ; rdfs:label "所在业务流程"@zh ;
+    rdfs:domain :ProcessStep ; rdfs:range :BusinessProcess .
+:stepTopic a owl:ObjectProperty ; rdfs:label "关联主题"@zh ;
+    rdfs:domain :ProcessStep ; rdfs:range :ProcessTopic .
+:stepSource a owl:ObjectProperty ; rdfs:label "环节依据"@zh ;
+    rdfs:domain :ProcessStep ; rdfs:range :Passage .
+:stepPosition a owl:DatatypeProperty ; rdfs:label "原文顺序"@zh ;
+    rdfs:domain :ProcessStep ; rdfs:range xsd:integer .
+:stepDepartment a owl:ObjectProperty ; rdfs:label "环节适用部门"@zh ;
+    rdfs:domain :ProcessStep ; rdfs:range :Department ;
+    owl:propertyChainAxiom ( :stepProcess :processDocument :documentDepartment ) .
+:ruleStep a owl:ObjectProperty ; rdfs:label "核对环节"@zh ;
+    rdfs:domain :CheckRule ; rdfs:range :ProcessStep .
+:ruleDefinition a owl:DatatypeProperty ; rdfs:label "演示核对条件"@zh ;
+    rdfs:domain :CheckRule ; rdfs:range xsd:string .
+:ruleDocument a owl:ObjectProperty ; rdfs:label "规则依据文件"@zh ;
+    rdfs:domain :CheckRule ; rdfs:range :Document ;
+    owl:propertyChainAxiom ( :ruleStep :stepSource :partOf ) .
+:ruleReviewHead a owl:ObjectProperty ; rdfs:label "适用部门负责人（非授权）"@zh ;
+    rdfs:domain :CheckRule ; rdfs:range :Employee ;
+    owl:propertyChainAxiom ( :ruleStep :stepProcess :processDocument :documentDepartment :departmentHead ) .
+:BusinessProcessShape a sh:NodeShape ; sh:targetClass :BusinessProcess ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :processDocument ; sh:class :Document ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :processUnit ; sh:class :BusinessEntity ; sh:maxCount 1 ],
+        [ sh:path :processDepartment ; sh:class :Department ; sh:maxCount 1 ],
+        [ sh:path :processStamp ; sh:datatype xsd:string ; sh:pattern "^[a-f0-9]{64}$" ; sh:minCount 1 ; sh:maxCount 1 ] .
+:ProcessStepShape a sh:NodeShape ; sh:targetClass :ProcessStep ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :stepProcess ; sh:class :BusinessProcess ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :stepTopic ; sh:class :ProcessTopic ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :stepSource ; sh:class :Passage ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :stepPosition ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :stepDepartment ; sh:class :Department ; sh:maxCount 1 ] .
+:CheckRuleShape a sh:NodeShape ; sh:targetClass :CheckRule ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :ruleStep ; sh:class :ProcessStep ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :ruleDefinition ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :ruleDocument ; sh:class :Document ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :ruleReviewHead ; sh:class :Employee ] .
+:ProcessTopicShape a sh:NodeShape ; sh:targetClass :ProcessTopic ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ; sh:property :NameShape .
+
+# Only declared, writable direct properties can be asserted by an administrator.
+:editable a owl:AnnotationProperty .
+:inProcess a owl:ObjectProperty ; rdfs:label "所属流程"@zh ; :editable true ;
+    rdfs:domain :BusinessEntity ; rdfs:range :BusinessEntity .
+:approvedBy a owl:ObjectProperty ; rdfs:label "审批方"@zh ; :editable true ;
+    rdfs:domain :BusinessEntity ; rdfs:range :BusinessEntity .
+:requires a owl:ObjectProperty ; rdfs:label "需要"@zh ; :editable true ;
+    rdfs:domain :BusinessEntity ; rdfs:range :BusinessEntity .
+:ownedByUnit a owl:ObjectProperty ; rdfs:label "归口部门"@zh ; :editable true ;
+    rdfs:domain :BusinessEntity ; rdfs:range :BusinessEntity .
+:processMaterials a owl:ObjectProperty ; rdfs:label "所在流程所需材料"@zh ;
+    rdfs:domain :BusinessEntity ; rdfs:range :BusinessEntity ;
+    owl:propertyChainAxiom ( :inProcess :requires ) .
+:processApprover a owl:ObjectProperty ; rdfs:label "所在流程审批方"@zh ;
+    rdfs:domain :BusinessEntity ; rdfs:range :BusinessEntity ;
+    owl:propertyChainAxiom ( :inProcess :approvedBy ) .
+
+:BusinessEntity a owl:Class ; rdfs:label "业务实体"@zh .
+:BusinessEntityShape a sh:NodeShape ; sh:targetClass :BusinessEntity ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :inProcess ; sh:class :BusinessEntity ],
+        [ sh:path :approvedBy ; sh:class :BusinessEntity ],
+        [ sh:path :requires ; sh:class :BusinessEntity ],
+        [ sh:path :ownedByUnit ; sh:class :BusinessEntity ],
+        [ sh:path :processMaterials ; sh:class :BusinessEntity ],
+        [ sh:path :processApprover ; sh:class :BusinessEntity ],
+        [ sh:path :hasFact ; sh:class :BusinessFact ],
+        [ sh:path :relatedEntity ; sh:class :BusinessEntity ] .
+:hasFact a owl:ObjectProperty ; rdfs:label "关系记录"@zh ;
+    rdfs:domain :BusinessEntity ; rdfs:range :BusinessFact .
+:relatedEntity a owl:ObjectProperty ; rdfs:label "关联实体"@zh ;
+    rdfs:domain :BusinessEntity ; rdfs:range :BusinessEntity ;
+    owl:propertyChainAxiom ( :hasFact :factTarget ) .
+
+:BusinessFact a owl:Class ; rdfs:label "业务关系候选"@zh .
+:BusinessFactShape a sh:NodeShape ; sh:targetClass :BusinessFact ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path [ sh:inversePath :hasFact ] ; sh:class :BusinessEntity ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :predicateName ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ],
+        [ sh:path :factQuote ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ],
+        [ sh:path :factTarget ; sh:class :BusinessEntity ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :factSource ; sh:class :Passage ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :factOwner ; sh:class :Department ; sh:maxCount 1 ],
+        [ sh:path :factDocument ; sh:class :Document ; sh:maxCount 1 ] .
+:predicateName a owl:DatatypeProperty ; rdfs:label "关系名称"@zh ;
+    rdfs:domain :BusinessFact ; rdfs:range xsd:string .
+:factQuote a owl:DatatypeProperty ; rdfs:label "制度原句"@zh ;
+    rdfs:domain :BusinessFact ; rdfs:range xsd:string .
+:factTarget a owl:ObjectProperty ; rdfs:label "关系客体"@zh ;
+    rdfs:domain :BusinessFact ; rdfs:range :BusinessEntity .
+:factSource a owl:ObjectProperty ; rdfs:label "原文依据"@zh ;
+    rdfs:domain :BusinessFact ; rdfs:range :Passage .
+:factOwner a owl:ObjectProperty ; rdfs:label "异常处理部门"@zh ;
+    rdfs:domain :BusinessFact ; rdfs:range :Department .
+:factDocument a owl:ObjectProperty ; rdfs:label "依据文档"@zh ;
+    rdfs:domain :BusinessFact ; rdfs:range :Document ;
+    owl:propertyChainAxiom ( :factSource :partOf ) .
+
+:BusinessTask a owl:Class ; rdfs:label "执行任务"@zh .
+:BusinessTaskShape a sh:NodeShape ; sh:targetClass :BusinessTask ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :taskPolicy ; sh:class :BusinessFact ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :taskState ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ;
+          sh:in ( "assigned" "submitted" "returned" "closed" "cancelled" ) ],
+        [ sh:path :taskDepartment ; sh:class :Department ; sh:maxCount 1 ] .
+:taskPolicy a owl:ObjectProperty ; rdfs:label "适用规则"@zh ;
+    rdfs:domain :BusinessTask ; rdfs:range :BusinessFact .
+:taskState a owl:DatatypeProperty ; rdfs:label "执行状态"@zh ;
+    rdfs:domain :BusinessTask ; rdfs:range xsd:string .
+:taskDepartment a owl:ObjectProperty ; rdfs:label "任务责任部门"@zh ;
+    rdfs:domain :BusinessTask ; rdfs:range :Department ;
+    owl:propertyChainAxiom ( :taskPolicy :factOwner ) .
+
+# Closed instance shapes. Only declared predicates, rdf:type and rdfs:label are permitted.
+:NameShape a sh:PropertyShape ; sh:path rdfs:label ; sh:datatype xsd:string ;
+    sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 .
+
+:KnowledgeBase a owl:Class ; rdfs:label "知识库"@zh .
+:KnowledgeBaseShape a sh:NodeShape ; sh:targetClass :KnowledgeBase ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :visibility ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ; sh:in ( "public" "department" "admin" ) ],
+        [ sh:path :kbDepartment ; sh:class :Department ; sh:maxCount 1 ] .
+:visibility a owl:DatatypeProperty ; rdfs:label "可见范围"@zh ;
+    rdfs:domain :KnowledgeBase ; rdfs:range xsd:string .
+:kbDepartment a owl:ObjectProperty ; rdfs:label "限定部门"@zh ;
+    rdfs:domain :KnowledgeBase ; rdfs:range :Department .
+
+:Department a owl:Class ; rdfs:label "部门"@zh .
+:DepartmentShape a sh:NodeShape ; sh:targetClass :Department ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :parentDepartment ; sh:class :Department ; sh:maxCount 1 ],
+        [ sh:path :departmentHead ; sh:class :Employee ],
+        [ sh:path :departmentOperator ; sh:class :Employee ] .
+:parentDepartment a owl:ObjectProperty ; rdfs:label "上级部门"@zh ;
+    rdfs:domain :Department ; rdfs:range :Department .
+:departmentHead a owl:ObjectProperty ; rdfs:label "部门负责人"@zh ;
+    rdfs:domain :Department ; rdfs:range :Employee .
+:departmentOperator a owl:ObjectProperty ; rdfs:label "部门管理员"@zh ;
+    rdfs:domain :Department ; rdfs:range :Employee .
+
+
+:Employee a owl:Class ; rdfs:label "人员"@zh .
+:EmployeeShape a sh:NodeShape ; sh:targetClass :Employee ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :belongsTo ; sh:class :Department ; sh:maxCount 1 ] .
+:belongsTo a owl:ObjectProperty ; rdfs:label "所属部门"@zh ;
+    rdfs:domain :Employee ; rdfs:range :Department .
+
+:Document a owl:Class ; rdfs:label "文档"@zh .
+:DocumentShape a sh:NodeShape ; sh:targetClass :Document ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :inBase ; sh:class :KnowledgeBase ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :version ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ; sh:minInclusive 1 ],
+        [ sh:path :classification ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ; sh:in ( "shared" "restricted" ) ],
+        [ sh:path :documentDepartment ; sh:class :Department ; sh:maxCount 1 ] .
+:inBase a owl:ObjectProperty ; rdfs:label "所属知识库"@zh ;
+    rdfs:domain :Document ; rdfs:range :KnowledgeBase .
+:version a owl:DatatypeProperty ; rdfs:label "当前版本"@zh ;
+    rdfs:domain :Document ; rdfs:range xsd:integer .
+:classification a owl:DatatypeProperty ; rdfs:label "访问分类"@zh ;
+    rdfs:domain :Document ; rdfs:range xsd:string .
+:documentDepartment a owl:ObjectProperty ; rdfs:label "文档部门"@zh ;
+    rdfs:domain :Document ; rdfs:range :Department .
+
+:Passage a owl:Class ; rdfs:label "原文片段"@zh .
+:PassageShape a sh:NodeShape ; sh:targetClass :Passage ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :partOf ; sh:class :Document ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :location ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ],
+        [ sh:path :digest ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[a-f0-9]{64}$" ] .
+:partOf a owl:ObjectProperty ; rdfs:label "来源文档"@zh ;
+    rdfs:domain :Passage ; rdfs:range :Document .
+:location a owl:DatatypeProperty ; rdfs:label "原文位置"@zh ;
+    rdfs:domain :Passage ; rdfs:range xsd:string .
+:digest a owl:DatatypeProperty ; rdfs:label "片段摘要"@zh ;
+    rdfs:domain :Passage ; rdfs:range xsd:string .
+
+:RetentionClaim a owl:Class ; rdfs:label "保管条款候选"@zh .
+:RetentionClaimShape a sh:NodeShape ; sh:targetClass :RetentionClaim ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :subjectName ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ],
+        [ sh:path :days ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ; sh:minInclusive 1 ],
+        [ sh:path :custodian ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ],
+        [ sh:path :quotedText ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ],
+        [ sh:path :evidence ; sh:class :Passage ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :policyDocument ; sh:class :Document ] .
+:subjectName a owl:DatatypeProperty ; rdfs:label "业务主体"@zh ;
+    rdfs:domain :RetentionClaim ; rdfs:range xsd:string .
+:days a owl:DatatypeProperty ; rdfs:label "保留天数"@zh ;
+    rdfs:domain :RetentionClaim ; rdfs:range xsd:integer .
+:custodian a owl:DatatypeProperty ; rdfs:label "归档责任岗位"@zh ;
+    rdfs:domain :RetentionClaim ; rdfs:range xsd:string .
+:quotedText a owl:DatatypeProperty ; rdfs:label "原文表述"@zh ;
+    rdfs:domain :RetentionClaim ; rdfs:range xsd:string .
+:evidence a owl:ObjectProperty ; rdfs:label "依据片段"@zh ;
+    rdfs:domain :RetentionClaim ; rdfs:range :Passage .
+:policyDocument a owl:ObjectProperty ; rdfs:label "条款来源"@zh ;
+    rdfs:domain :RetentionClaim ; rdfs:range :Document ;
+    owl:propertyChainAxiom ( :evidence :partOf ) .
+
+:Answer a owl:Class ; rdfs:label "问答记录"@zh .
+:AnswerShape a sh:NodeShape ; sh:targetClass :Answer ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :cites ; sh:class :Passage ; sh:minCount 1 ],
+        [ sh:path :citesDocument ; sh:class :Document ] .
+:cites a owl:ObjectProperty ; rdfs:label "引用片段"@zh ;
+    rdfs:domain :Answer ; rdfs:range :Passage .
+:citesDocument a owl:ObjectProperty ; rdfs:label "引用文档"@zh ;
+    rdfs:domain :Answer ; rdfs:range :Document ;
+    owl:propertyChainAxiom ( :cites :partOf ) .
+
+:Gap a owl:Class ; rdfs:label "知识缺口"@zh .
+:GapShape a sh:NodeShape ; sh:targetClass :Gap ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :affects ; sh:class :KnowledgeBase ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :gapOwner ; sh:class :Department ; sh:maxCount 1 ],
+        [ sh:path :gapStage ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ] .
+:affects a owl:ObjectProperty ; rdfs:label "影响知识库"@zh ;
+    rdfs:domain :Gap ; rdfs:range :KnowledgeBase .
+:gapOwner a owl:ObjectProperty ; rdfs:label "责任部门"@zh ;
+    rdfs:domain :Gap ; rdfs:range :Department .
+:gapStage a owl:DatatypeProperty ; rdfs:label "处理阶段"@zh ;
+    rdfs:domain :Gap ; rdfs:range xsd:string .
+
+:Ticket a owl:Class ; rdfs:label "人工工单"@zh .
+:TicketShape a sh:NodeShape ; sh:targetClass :Ticket ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :raisedBy ; sh:class :Employee ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :assignedTo ; sh:class :Employee ; sh:maxCount 1 ],
+        [ sh:path :ticketDepartment ; sh:class :Department ; sh:maxCount 1 ],
+        [ sh:path :ticketBase ; sh:class :KnowledgeBase ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :ticketState ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ; sh:in ( "pending" "in_progress" "resolved" "closed" ) ],
+        [ sh:path :ticketReview ; sh:class :Review ; sh:maxCount 1 ],
+        [ sh:path :relatedGap ; sh:class :Gap ; sh:maxCount 1 ],
+        [ sh:path :suggestedDepartment ; sh:class :Department ; sh:maxCount 1 ],
+        [ sh:path :ticketPublication ; sh:class :Document ] .
+:relatedGap a owl:ObjectProperty ; rdfs:label "同题已指派缺口"@zh ;
+    rdfs:domain :Ticket ; rdfs:range :Gap .
+:suggestedDepartment a owl:ObjectProperty ; rdfs:label "缺口建议部门"@zh ;
+    rdfs:domain :Ticket ; rdfs:range :Department ;
+    owl:propertyChainAxiom ( :relatedGap :gapOwner ) .
+:raisedBy a owl:ObjectProperty ; rdfs:label "提问人"@zh ;
+    rdfs:domain :Ticket ; rdfs:range :Employee .
+:assignedTo a owl:ObjectProperty ; rdfs:label "指派给"@zh ;
+    rdfs:domain :Ticket ; rdfs:range :Employee .
+:ticketDepartment a owl:ObjectProperty ; rdfs:label "受理部门"@zh ;
+    rdfs:domain :Ticket ; rdfs:range :Department .
+:ticketBase a owl:ObjectProperty ; rdfs:label "咨询知识库"@zh ;
+    rdfs:domain :Ticket ; rdfs:range :KnowledgeBase .
+:ticketState a owl:DatatypeProperty ; rdfs:label "工单状态"@zh ;
+    rdfs:domain :Ticket ; rdfs:range xsd:string .
+:ticketReview a owl:ObjectProperty ; rdfs:label "结单复核"@zh ;
+    rdfs:domain :Ticket ; rdfs:range :Review .
+:ticketPublication a owl:ObjectProperty ; rdfs:label "发布经验"@zh ;
+    rdfs:domain :Ticket ; rdfs:range :Document ;
+    owl:propertyChainAxiom ( :ticketReview :published ) .
+
+:Device a owl:Class ; rdfs:label "监测设备"@zh .
+:DeviceShape a sh:NodeShape ; sh:targetClass :Device ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :boundTo ; sh:class :KnowledgeBase ; sh:maxCount 1 ],
+        [ sh:path :hasAlarm ; sh:class :Alarm ],
+        [ sh:path :hasOrder ; sh:class :WorkOrder ],
+        [ sh:path :devicePublication ; sh:class :Document ] .
+:boundTo a owl:ObjectProperty ; rdfs:label "当前绑定"@zh ;
+    rdfs:domain :Device ; rdfs:range :KnowledgeBase .
+:hasAlarm a owl:ObjectProperty ; rdfs:label "发生报警"@zh ;
+    rdfs:domain :Device ; rdfs:range :Alarm .
+:hasOrder a owl:ObjectProperty ; rdfs:label "关联维修工单"@zh ;
+    rdfs:domain :Device ; rdfs:range :WorkOrder ;
+    owl:propertyChainAxiom ( :hasAlarm :workOrder ) .
+:devicePublication a owl:ObjectProperty ; rdfs:label "维修沉淀文档"@zh ;
+    rdfs:domain :Device ; rdfs:range :Document ;
+    owl:propertyChainAxiom ( :hasAlarm :workOrder :orderReview :published ) .
+
+:Alarm a owl:Class ; rdfs:label "报警事件"@zh .
+:AlarmShape a sh:NodeShape ; sh:targetClass :Alarm ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :metric ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ],
+        [ sh:path :reading ; sh:datatype xsd:double ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :threshold ; sh:datatype xsd:double ; sh:minCount 1 ; sh:maxCount 1 ],
+        [ sh:path :workOrder ; sh:class :WorkOrder ; sh:maxCount 1 ] .
+:metric a owl:DatatypeProperty ; rdfs:label "监测指标"@zh ;
+    rdfs:domain :Alarm ; rdfs:range xsd:string .
+:reading a owl:DatatypeProperty ; rdfs:label "触发读数"@zh ;
+    rdfs:domain :Alarm ; rdfs:range xsd:double .
+:threshold a owl:DatatypeProperty ; rdfs:label "报警阈值"@zh ;
+    rdfs:domain :Alarm ; rdfs:range xsd:double .
+:workOrder a owl:ObjectProperty ; rdfs:label "触发维修工单"@zh ;
+    rdfs:domain :Alarm ; rdfs:range :WorkOrder .
+
+:WorkOrder a owl:Class ; rdfs:label "维修工单"@zh .
+:WorkOrderShape a sh:NodeShape ; sh:targetClass :WorkOrder ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :orderState ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ],
+        [ sh:path :orderReview ; sh:class :Review ; sh:maxCount 1 ],
+        [ sh:path :orderPublication ; sh:class :Document ] .
+:orderState a owl:DatatypeProperty ; rdfs:label "处置状态"@zh ;
+    rdfs:domain :WorkOrder ; rdfs:range xsd:string .
+:orderReview a owl:ObjectProperty ; rdfs:label "验收复核"@zh ;
+    rdfs:domain :WorkOrder ; rdfs:range :Review .
+:orderPublication a owl:ObjectProperty ; rdfs:label "发布经验"@zh ;
+    rdfs:domain :WorkOrder ; rdfs:range :Document ;
+    owl:propertyChainAxiom ( :orderReview :published ) .
+
+:Review a owl:Class ; rdfs:label "结单复核"@zh .
+:ReviewShape a sh:NodeShape ; sh:targetClass :Review ;
+    sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+    sh:property :NameShape,
+        [ sh:path :outcome ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ; sh:in ( "pending" "publish" "existing" "individual" "submitted" ) ],
+        [ sh:path :published ; sh:class :Document ; sh:maxCount 1 ],
+        [ sh:path :linked ; sh:class :Document ; sh:maxCount 1 ] .
+:outcome a owl:DatatypeProperty ; rdfs:label "复核结论"@zh ;
+    rdfs:domain :Review ; rdfs:range xsd:string .
+:published a owl:ObjectProperty ; rdfs:label "发布文档"@zh ;
+    rdfs:domain :Review ; rdfs:range :Document .
+:linked a owl:ObjectProperty ; rdfs:label "关联已有文档"@zh ;
+    rdfs:domain :Review ; rdfs:range :Document .
+
+# A visible publication must be a publication decision. Documents outside this view may be absent.
+:TicketShape sh:or (
+    [ sh:property [ sh:path :ticketReview ; sh:maxCount 0 ] ]
+    [ sh:property [ sh:path :ticketState ; sh:hasValue "closed" ] ]
+) .
+:WorkOrderShape sh:or (
+    [ sh:property [ sh:path :orderReview ; sh:maxCount 0 ] ]
+    [ sh:property [ sh:path :orderState ; sh:hasValue "closed" ] ]
+) .
+:ReviewShape sh:or (
+    [ sh:property [ sh:path :published ; sh:maxCount 0 ] ]
+    [ sh:property [ sh:path :outcome ; sh:hasValue "publish" ] ]
+) ; sh:or (
+    [ sh:property [ sh:path :linked ; sh:maxCount 0 ] ]
+    [ sh:property [ sh:path :outcome ; sh:hasValue "existing" ] ]
+) .
+:KnowledgeBaseShape sh:or (
+    [ sh:property [ sh:path :visibility ; sh:hasValue "department" ],
+                  [ sh:path :kbDepartment ; sh:minCount 1 ] ]
+    [ sh:property [ sh:path :visibility ; sh:in ( "public" "admin" ) ],
+                  [ sh:path :kbDepartment ; sh:maxCount 0 ] ]
+) .

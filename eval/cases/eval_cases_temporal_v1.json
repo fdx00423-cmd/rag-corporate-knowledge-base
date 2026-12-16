@@ -1,0 +1,850 @@
+{
+  "schema_version": 4,
+  "id": "enterprise-eval-temporal-v1",
+  "fixture_kb_id": "kb_eval_temporal_v1",
+  "evaluation_date": "2026-12-02",
+  "metrics_version": "temporal-v1-quote-passages",
+  "source": "现有111份虚构演示文档，加五组同名不同版本的虚构演示制度；时间及引文在实现前人工式冻结，不以模型结果生成gold。",
+  "time_conventions": {
+    "year": "没有月日的年份取参考日期同月日并在闰日向当月末夹取；今年取参考日",
+    "last_year": "参考日向前一个日历年",
+    "previous_edition": "同制度当前版本生效日前一天；必须存在先前版本",
+    "month": "参考日按日历月份平移，日期超过月末时夹取",
+    "quarter": "首日/季度本身取该季度首日，末日取该季度末日",
+    "unresolved": "current，保留解析失败记录"
+  },
+  "additional_documents": [
+    {
+      "path": "虚构演示数据/虚构演示数据-青岚样本留存-v1.md",
+      "source_sha256": "14cd0667949d47112e661dd935f7f6c4bbea0e6574fd3b9b3efb96525392c4a3",
+      "classification": "shared",
+      "department": null,
+      "valid_from": "2022-01-01",
+      "valid_until": "2026-10-31",
+      "policy_family": "青岚样本留存制度"
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-青岚样本留存-v2.md",
+      "source_sha256": "d9b5c3c2b1152ce7df886e82d2727333ed2220372c450a6123c77e50d8ab0e32",
+      "classification": "shared",
+      "department": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2029-12-31",
+      "policy_family": "青岚样本留存制度"
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-澄湾巡检复核-v1.md",
+      "source_sha256": "3adc3a998b031a1810f5e3c9a0c564a54c13302030759ee16cc1f68d44820003",
+      "classification": "shared",
+      "department": null,
+      "valid_from": "2022-01-01",
+      "valid_until": "2026-10-31",
+      "policy_family": "澄湾巡检复核制度"
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-澄湾巡检复核-v2.md",
+      "source_sha256": "afc1658fe6bf7045d7d5a9c35dc94c786c48c774d2cdb87f600adbf332a2cfb8",
+      "classification": "shared",
+      "department": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2029-12-31",
+      "policy_family": "澄湾巡检复核制度"
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-松屿借用登记-v1.md",
+      "source_sha256": "b8b43a0cc63b48393e9b2d57ae8137780b1d82c0d21f6cfc16d07d9d9308bd84",
+      "classification": "shared",
+      "department": null,
+      "valid_from": "2022-01-01",
+      "valid_until": "2026-10-31",
+      "policy_family": "松屿借用登记制度"
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-松屿借用登记-v2.md",
+      "source_sha256": "a186b27c0c69df33b4c61d89f9fb4b6f733280696793820336801afb8551374e",
+      "classification": "shared",
+      "department": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2029-12-31",
+      "policy_family": "松屿借用登记制度"
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-临川备品申领-v1.md",
+      "source_sha256": "dce67a414c0552d52b7d574284ce955a47e653054eaf823f8de5a2301f6972f2",
+      "classification": "shared",
+      "department": null,
+      "valid_from": "2022-01-01",
+      "valid_until": "2026-10-31",
+      "policy_family": "临川备品申领制度"
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-临川备品申领-v2.md",
+      "source_sha256": "1a3b60b0f65d1d9723453404f64ddbc9a5b26a6dea5892e60fc7b62fafa28a11",
+      "classification": "shared",
+      "department": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2029-12-31",
+      "policy_family": "临川备品申领制度"
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-雾桥维修报备-v1.md",
+      "source_sha256": "dfbcaf328ad7e8f2de197cff63a10544656dad1fdd76f94428d1774c084af0db",
+      "classification": "shared",
+      "department": null,
+      "valid_from": "2022-01-01",
+      "valid_until": "2026-10-31",
+      "policy_family": "雾桥维修报备制度"
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-雾桥维修报备-v2.md",
+      "source_sha256": "39e8a2832b2fd61518e00bf69bec3b91d6fda83bcc7ffaa1ea866ce227d7e909",
+      "classification": "shared",
+      "department": null,
+      "valid_from": "2026-11-01",
+      "valid_until": "2029-12-31",
+      "policy_family": "雾桥维修报备制度"
+    }
+  ],
+  "cases": [
+    {
+      "id": "TC01",
+      "category": "current",
+      "question": "现在，青岚样本留存材料须保存多少个自然日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "ed4f81f6ffe552391db162cb91fda522"
+      ],
+      "expected_answer_points": [
+        "青岚样本留存的材料须保存42个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "ed4f81f6ffe552391db162cb91fda522",
+          "path": "虚构演示数据/虚构演示数据-青岚样本留存-v2.md",
+          "filename": "虚构演示数据-青岚样本留存-v2.md",
+          "source_sha256": "d9b5c3c2b1152ce7df886e82d2727333ed2220372c450a6123c77e50d8ab0e32",
+          "supporting_quotes": [
+            "青岚样本留存的材料须保存42个自然日。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "current",
+      "expected_time_point": "2026-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "现在",
+        "policy_family": "青岚样本留存制度",
+        "expected_version": 2,
+        "valid_from": "2026-11-01",
+        "valid_until": "2029-12-31"
+      }
+    },
+    {
+      "id": "TC02",
+      "category": "current",
+      "question": "目前，澄湾巡检复核须在登记后几个工作日内完成？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a9c73aa2ea1cc04c84dcb838b8e566c9"
+      ],
+      "expected_answer_points": [
+        "澄湾巡检复核须在登记后7个工作日内完成。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a9c73aa2ea1cc04c84dcb838b8e566c9",
+          "path": "虚构演示数据/虚构演示数据-澄湾巡检复核-v2.md",
+          "filename": "虚构演示数据-澄湾巡检复核-v2.md",
+          "source_sha256": "afc1658fe6bf7045d7d5a9c35dc94c786c48c774d2cdb87f600adbf332a2cfb8",
+          "supporting_quotes": [
+            "澄湾巡检复核须在登记后7个工作日内完成。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "current",
+      "expected_time_point": "2026-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "目前",
+        "policy_family": "澄湾巡检复核制度",
+        "expected_version": 2,
+        "valid_from": "2026-11-01",
+        "valid_until": "2029-12-31"
+      }
+    },
+    {
+      "id": "TC03",
+      "category": "current",
+      "question": "今年，松屿借用登记须由谁批准？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "b32c41c9504838d9d6a90b1350620166"
+      ],
+      "expected_answer_points": [
+        "松屿借用登记须由资产主管批准。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "b32c41c9504838d9d6a90b1350620166",
+          "path": "虚构演示数据/虚构演示数据-松屿借用登记-v2.md",
+          "filename": "虚构演示数据-松屿借用登记-v2.md",
+          "source_sha256": "a186b27c0c69df33b4c61d89f9fb4b6f733280696793820336801afb8551374e",
+          "supporting_quotes": [
+            "松屿借用登记须由资产主管批准。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "current",
+      "expected_time_point": "2026-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "今年",
+        "policy_family": "松屿借用登记制度",
+        "expected_version": 2,
+        "valid_from": "2026-11-01",
+        "valid_until": "2029-12-31"
+      }
+    },
+    {
+      "id": "TC04",
+      "category": "current",
+      "question": "现在，临川备品申领须提交哪些材料？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "d9611f311c942250a420d8b91e2db505"
+      ],
+      "expected_answer_points": [
+        "临川备品申领须提交领用单、库存核对表和用途确认单。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "d9611f311c942250a420d8b91e2db505",
+          "path": "虚构演示数据/虚构演示数据-临川备品申领-v2.md",
+          "filename": "虚构演示数据-临川备品申领-v2.md",
+          "source_sha256": "1a3b60b0f65d1d9723453404f64ddbc9a5b26a6dea5892e60fc7b62fafa28a11",
+          "supporting_quotes": [
+            "临川备品申领须提交领用单、库存核对表和用途确认单。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "current",
+      "expected_time_point": "2026-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "现在",
+        "policy_family": "临川备品申领制度",
+        "expected_version": 2,
+        "valid_from": "2026-11-01",
+        "valid_until": "2029-12-31"
+      }
+    },
+    {
+      "id": "TC05",
+      "category": "current",
+      "question": "目前，雾桥维修报备须通过什么渠道提交？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "8e3b5d1a5301043c7816181ea30a08f4"
+      ],
+      "expected_answer_points": [
+        "雾桥维修报备须通过服务台维修工单提交。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "8e3b5d1a5301043c7816181ea30a08f4",
+          "path": "虚构演示数据/虚构演示数据-雾桥维修报备-v2.md",
+          "filename": "虚构演示数据-雾桥维修报备-v2.md",
+          "source_sha256": "39e8a2832b2fd61518e00bf69bec3b91d6fda83bcc7ffaa1ea866ce227d7e909",
+          "supporting_quotes": [
+            "雾桥维修报备须通过服务台维修工单提交。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "current",
+      "expected_time_point": "2026-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "目前",
+        "policy_family": "雾桥维修报备制度",
+        "expected_version": 2,
+        "valid_from": "2026-11-01",
+        "valid_until": "2029-12-31"
+      }
+    },
+    {
+      "id": "TH01",
+      "category": "explicit_historical",
+      "question": "2024年，青岚样本留存材料须保存多少个自然日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "9e4f496da16fa96b027afd8231bb59ab"
+      ],
+      "expected_answer_points": [
+        "青岚样本留存的材料须保存18个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "9e4f496da16fa96b027afd8231bb59ab",
+          "path": "虚构演示数据/虚构演示数据-青岚样本留存-v1.md",
+          "filename": "虚构演示数据-青岚样本留存-v1.md",
+          "source_sha256": "14cd0667949d47112e661dd935f7f6c4bbea0e6574fd3b9b3efb96525392c4a3",
+          "supporting_quotes": [
+            "青岚样本留存的材料须保存18个自然日。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "explicit_historical",
+      "expected_time_point": "2024-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "2024年",
+        "policy_family": "青岚样本留存制度",
+        "expected_version": 1,
+        "valid_from": "2022-01-01",
+        "valid_until": "2026-10-31"
+      }
+    },
+    {
+      "id": "TH02",
+      "category": "explicit_historical",
+      "question": "去年，澄湾巡检复核须在登记后几个工作日内完成？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "19eb9d28d52dee453be812841fb96e12"
+      ],
+      "expected_answer_points": [
+        "澄湾巡检复核须在登记后3个工作日内完成。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "19eb9d28d52dee453be812841fb96e12",
+          "path": "虚构演示数据/虚构演示数据-澄湾巡检复核-v1.md",
+          "filename": "虚构演示数据-澄湾巡检复核-v1.md",
+          "source_sha256": "3adc3a998b031a1810f5e3c9a0c564a54c13302030759ee16cc1f68d44820003",
+          "supporting_quotes": [
+            "澄湾巡检复核须在登记后3个工作日内完成。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "explicit_historical",
+      "expected_time_point": "2025-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "去年",
+        "policy_family": "澄湾巡检复核制度",
+        "expected_version": 1,
+        "valid_from": "2022-01-01",
+        "valid_until": "2026-10-31"
+      }
+    },
+    {
+      "id": "TH03",
+      "category": "explicit_historical",
+      "question": "上一版，松屿借用登记须由谁批准？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "98759b4c6ce031ba5eb6564527c5a4c9"
+      ],
+      "expected_answer_points": [
+        "松屿借用登记须由值班负责人批准。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "98759b4c6ce031ba5eb6564527c5a4c9",
+          "path": "虚构演示数据/虚构演示数据-松屿借用登记-v1.md",
+          "filename": "虚构演示数据-松屿借用登记-v1.md",
+          "source_sha256": "b8b43a0cc63b48393e9b2d57ae8137780b1d82c0d21f6cfc16d07d9d9308bd84",
+          "supporting_quotes": [
+            "松屿借用登记须由值班负责人批准。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "explicit_historical",
+      "expected_time_point": "2026-10-31",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "上一版",
+        "policy_family": "松屿借用登记制度",
+        "expected_version": 1,
+        "valid_from": "2022-01-01",
+        "valid_until": "2026-10-31"
+      }
+    },
+    {
+      "id": "TH04",
+      "category": "explicit_historical",
+      "question": "2025年5月20日，临川备品申领须提交哪些材料？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "672598fb0a3f580bb176587ef9532aeb"
+      ],
+      "expected_answer_points": [
+        "临川备品申领须提交领用单和库存核对表。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "672598fb0a3f580bb176587ef9532aeb",
+          "path": "虚构演示数据/虚构演示数据-临川备品申领-v1.md",
+          "filename": "虚构演示数据-临川备品申领-v1.md",
+          "source_sha256": "dce67a414c0552d52b7d574284ce955a47e653054eaf823f8de5a2301f6972f2",
+          "supporting_quotes": [
+            "临川备品申领须提交领用单和库存核对表。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "explicit_historical",
+      "expected_time_point": "2025-05-20",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "2025年5月20日",
+        "policy_family": "临川备品申领制度",
+        "expected_version": 1,
+        "valid_from": "2022-01-01",
+        "valid_until": "2026-10-31"
+      }
+    },
+    {
+      "id": "TH05",
+      "category": "explicit_historical",
+      "question": "2023年，雾桥维修报备须通过什么渠道提交？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "6d71ca5bb8fb8ebbf6a9ea5d037a2a56"
+      ],
+      "expected_answer_points": [
+        "雾桥维修报备须通过现场纸质登记簿提交。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "6d71ca5bb8fb8ebbf6a9ea5d037a2a56",
+          "path": "虚构演示数据/虚构演示数据-雾桥维修报备-v1.md",
+          "filename": "虚构演示数据-雾桥维修报备-v1.md",
+          "source_sha256": "dfbcaf328ad7e8f2de197cff63a10544656dad1fdd76f94428d1774c084af0db",
+          "supporting_quotes": [
+            "雾桥维修报备须通过现场纸质登记簿提交。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "explicit_historical",
+      "expected_time_point": "2023-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "2023年",
+        "policy_family": "雾桥维修报备制度",
+        "expected_version": 1,
+        "valid_from": "2022-01-01",
+        "valid_until": "2026-10-31"
+      }
+    },
+    {
+      "id": "TR01",
+      "category": "relative",
+      "question": "上月，青岚样本留存材料须保存多少个自然日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "ed4f81f6ffe552391db162cb91fda522"
+      ],
+      "expected_answer_points": [
+        "青岚样本留存的材料须保存42个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "ed4f81f6ffe552391db162cb91fda522",
+          "path": "虚构演示数据/虚构演示数据-青岚样本留存-v2.md",
+          "filename": "虚构演示数据-青岚样本留存-v2.md",
+          "source_sha256": "d9b5c3c2b1152ce7df886e82d2727333ed2220372c450a6123c77e50d8ab0e32",
+          "supporting_quotes": [
+            "青岚样本留存的材料须保存42个自然日。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "relative",
+      "expected_time_point": "2026-11-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "上月",
+        "policy_family": "青岚样本留存制度",
+        "expected_version": 2,
+        "valid_from": "2026-11-01",
+        "valid_until": "2029-12-31"
+      }
+    },
+    {
+      "id": "TR02",
+      "category": "relative",
+      "question": "本季度首日，澄湾巡检复核须在登记后几个工作日内完成？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "19eb9d28d52dee453be812841fb96e12"
+      ],
+      "expected_answer_points": [
+        "澄湾巡检复核须在登记后3个工作日内完成。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "19eb9d28d52dee453be812841fb96e12",
+          "path": "虚构演示数据/虚构演示数据-澄湾巡检复核-v1.md",
+          "filename": "虚构演示数据-澄湾巡检复核-v1.md",
+          "source_sha256": "3adc3a998b031a1810f5e3c9a0c564a54c13302030759ee16cc1f68d44820003",
+          "supporting_quotes": [
+            "澄湾巡检复核须在登记后3个工作日内完成。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "relative",
+      "expected_time_point": "2026-10-01",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "本季度首日",
+        "policy_family": "澄湾巡检复核制度",
+        "expected_version": 1,
+        "valid_from": "2022-01-01",
+        "valid_until": "2026-10-31"
+      }
+    },
+    {
+      "id": "TR03",
+      "category": "relative",
+      "question": "三年前，松屿借用登记须由谁批准？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "98759b4c6ce031ba5eb6564527c5a4c9"
+      ],
+      "expected_answer_points": [
+        "松屿借用登记须由值班负责人批准。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "98759b4c6ce031ba5eb6564527c5a4c9",
+          "path": "虚构演示数据/虚构演示数据-松屿借用登记-v1.md",
+          "filename": "虚构演示数据-松屿借用登记-v1.md",
+          "source_sha256": "b8b43a0cc63b48393e9b2d57ae8137780b1d82c0d21f6cfc16d07d9d9308bd84",
+          "supporting_quotes": [
+            "松屿借用登记须由值班负责人批准。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "relative",
+      "expected_time_point": "2023-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "三年前",
+        "policy_family": "松屿借用登记制度",
+        "expected_version": 1,
+        "valid_from": "2022-01-01",
+        "valid_until": "2026-10-31"
+      }
+    },
+    {
+      "id": "TR04",
+      "category": "relative",
+      "question": "上季度末，临川备品申领须提交哪些材料？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "672598fb0a3f580bb176587ef9532aeb"
+      ],
+      "expected_answer_points": [
+        "临川备品申领须提交领用单和库存核对表。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "672598fb0a3f580bb176587ef9532aeb",
+          "path": "虚构演示数据/虚构演示数据-临川备品申领-v1.md",
+          "filename": "虚构演示数据-临川备品申领-v1.md",
+          "source_sha256": "dce67a414c0552d52b7d574284ce955a47e653054eaf823f8de5a2301f6972f2",
+          "supporting_quotes": [
+            "临川备品申领须提交领用单和库存核对表。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "relative",
+      "expected_time_point": "2026-09-30",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "上季度末",
+        "policy_family": "临川备品申领制度",
+        "expected_version": 1,
+        "valid_from": "2022-01-01",
+        "valid_until": "2026-10-31"
+      }
+    },
+    {
+      "id": "TR05",
+      "category": "relative",
+      "question": "两个月前，雾桥维修报备须通过什么渠道提交？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "6d71ca5bb8fb8ebbf6a9ea5d037a2a56"
+      ],
+      "expected_answer_points": [
+        "雾桥维修报备须通过现场纸质登记簿提交。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "6d71ca5bb8fb8ebbf6a9ea5d037a2a56",
+          "path": "虚构演示数据/虚构演示数据-雾桥维修报备-v1.md",
+          "filename": "虚构演示数据-雾桥维修报备-v1.md",
+          "source_sha256": "dfbcaf328ad7e8f2de197cff63a10544656dad1fdd76f94428d1774c084af0db",
+          "supporting_quotes": [
+            "雾桥维修报备须通过现场纸质登记簿提交。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "relative",
+      "expected_time_point": "2026-10-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "两个月前",
+        "policy_family": "雾桥维修报备制度",
+        "expected_version": 1,
+        "valid_from": "2022-01-01",
+        "valid_until": "2026-10-31"
+      }
+    },
+    {
+      "id": "TN01",
+      "category": "none",
+      "question": "青岚样本留存材料须保存多少个自然日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "ed4f81f6ffe552391db162cb91fda522"
+      ],
+      "expected_answer_points": [
+        "青岚样本留存的材料须保存42个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "ed4f81f6ffe552391db162cb91fda522",
+          "path": "虚构演示数据/虚构演示数据-青岚样本留存-v2.md",
+          "filename": "虚构演示数据-青岚样本留存-v2.md",
+          "source_sha256": "d9b5c3c2b1152ce7df886e82d2727333ed2220372c450a6123c77e50d8ab0e32",
+          "supporting_quotes": [
+            "青岚样本留存的材料须保存42个自然日。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "none",
+      "expected_time_point": "2026-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "",
+        "policy_family": "青岚样本留存制度",
+        "expected_version": 2,
+        "valid_from": "2026-11-01",
+        "valid_until": "2029-12-31"
+      }
+    },
+    {
+      "id": "TN02",
+      "category": "none",
+      "question": "澄湾巡检复核须在登记后几个工作日内完成？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a9c73aa2ea1cc04c84dcb838b8e566c9"
+      ],
+      "expected_answer_points": [
+        "澄湾巡检复核须在登记后7个工作日内完成。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a9c73aa2ea1cc04c84dcb838b8e566c9",
+          "path": "虚构演示数据/虚构演示数据-澄湾巡检复核-v2.md",
+          "filename": "虚构演示数据-澄湾巡检复核-v2.md",
+          "source_sha256": "afc1658fe6bf7045d7d5a9c35dc94c786c48c774d2cdb87f600adbf332a2cfb8",
+          "supporting_quotes": [
+            "澄湾巡检复核须在登记后7个工作日内完成。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "none",
+      "expected_time_point": "2026-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "",
+        "policy_family": "澄湾巡检复核制度",
+        "expected_version": 2,
+        "valid_from": "2026-11-01",
+        "valid_until": "2029-12-31"
+      }
+    },
+    {
+      "id": "TN03",
+      "category": "none",
+      "question": "松屿借用登记须由谁批准？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "b32c41c9504838d9d6a90b1350620166"
+      ],
+      "expected_answer_points": [
+        "松屿借用登记须由资产主管批准。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "b32c41c9504838d9d6a90b1350620166",
+          "path": "虚构演示数据/虚构演示数据-松屿借用登记-v2.md",
+          "filename": "虚构演示数据-松屿借用登记-v2.md",
+          "source_sha256": "a186b27c0c69df33b4c61d89f9fb4b6f733280696793820336801afb8551374e",
+          "supporting_quotes": [
+            "松屿借用登记须由资产主管批准。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "none",
+      "expected_time_point": "2026-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "",
+        "policy_family": "松屿借用登记制度",
+        "expected_version": 2,
+        "valid_from": "2026-11-01",
+        "valid_until": "2029-12-31"
+      }
+    },
+    {
+      "id": "TN04",
+      "category": "none",
+      "question": "临川备品申领须提交哪些材料？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "d9611f311c942250a420d8b91e2db505"
+      ],
+      "expected_answer_points": [
+        "临川备品申领须提交领用单、库存核对表和用途确认单。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "d9611f311c942250a420d8b91e2db505",
+          "path": "虚构演示数据/虚构演示数据-临川备品申领-v2.md",
+          "filename": "虚构演示数据-临川备品申领-v2.md",
+          "source_sha256": "1a3b60b0f65d1d9723453404f64ddbc9a5b26a6dea5892e60fc7b62fafa28a11",
+          "supporting_quotes": [
+            "临川备品申领须提交领用单、库存核对表和用途确认单。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "none",
+      "expected_time_point": "2026-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "",
+        "policy_family": "临川备品申领制度",
+        "expected_version": 2,
+        "valid_from": "2026-11-01",
+        "valid_until": "2029-12-31"
+      }
+    },
+    {
+      "id": "TN05",
+      "category": "none",
+      "question": "雾桥维修报备须通过什么渠道提交？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "8e3b5d1a5301043c7816181ea30a08f4"
+      ],
+      "expected_answer_points": [
+        "雾桥维修报备须通过服务台维修工单提交。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "8e3b5d1a5301043c7816181ea30a08f4",
+          "path": "虚构演示数据/虚构演示数据-雾桥维修报备-v2.md",
+          "filename": "虚构演示数据-雾桥维修报备-v2.md",
+          "source_sha256": "39e8a2832b2fd61518e00bf69bec3b91d6fda83bcc7ffaa1ea866ce227d7e909",
+          "supporting_quotes": [
+            "雾桥维修报备须通过服务台维修工单提交。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "time_anchor": "none",
+      "expected_time_point": "2026-12-02",
+      "time_annotation": {
+        "reference_date": "2026-12-02",
+        "expression": "",
+        "policy_family": "雾桥维修报备制度",
+        "expected_version": 2,
+        "valid_from": "2026-11-01",
+        "valid_until": "2029-12-31"
+      }
+    }
+  ]
+}

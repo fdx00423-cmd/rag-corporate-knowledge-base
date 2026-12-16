@@ -1,0 +1,404 @@
+[
+  {
+    "name": "差旅与费用报销制度",
+    "digest": "1d8740df71d31619751881191bf3d879a594049a577eda7bc61cafccd307ad3e",
+    "department": null,
+    "version": 1
+  },
+  {
+    "name": "IT 服务台支持指南",
+    "digest": "e9e654d42f3576a15c3f405c48f01a8c5ca6934c43e1d15a7db626474252f8d8",
+    "department": null,
+    "version": 1
+  },
+  {
+    "name": "新员工入职与办公指南",
+    "digest": "28eda6f47ba909035e3faf7da158a693772a91a791d44883ac5c431512820ee9",
+    "department": null,
+    "version": 1
+  },
+  {
+    "name": "采购与供应商管理手册",
+    "digest": "8ff5f2e063d3d85e285c1da71c94d1a34e1ec516af5a326bdb3164ee3823cf3b",
+    "department": null,
+    "version": 1
+  },
+  {
+    "name": "信息安全事件响应手册",
+    "digest": "9ff323724ecc9b96cc36567d71183819a49ebd1b940cb4f5c74647942fc68fe3",
+    "department": null,
+    "version": 1
+  },
+  {
+    "name": "软件发布与回滚流程",
+    "digest": "bce7bb29671c5403e7e7d88a78eb9773d716fc2942a7042019df94069aeedb71",
+    "department": null,
+    "version": 1
+  },
+  {
+    "name": "固定资产借用与盘点指南",
+    "digest": "575a8804fe952930308f98f62aed4c58182184dd0cdbc4aa129dfab7d476549e",
+    "department": null,
+    "version": 1
+  },
+  {
+    "name": "知识库内容维护规范",
+    "digest": "c694fef40cfbc9732b5e784e4b0691d8a922ca16dca8c808ab9890425d677df7",
+    "department": null,
+    "version": 1
+  },
+  {
+    "name": "客户支持工单处理手册",
+    "digest": "f540aacede19b53b106b6fa70d7883f30988a9a051c99386561031e91821cefd",
+    "department": null,
+    "version": 1
+  },
+  {
+    "name": "会议室与访客接待手册",
+    "digest": "421852087609ed468d1acff83de841f5448b49a99e7be485961d68a3aaca3f0c",
+    "department": null,
+    "version": 1
+  },
+  {
+    "name": "数据备份与恢复演练手册",
+    "digest": "1f6d367011206977cc04ef413ec071783d066cff590db79d0e92f300bb3967e8",
+    "department": null,
+    "version": 1
+  },
+  {
+    "name": "年度人力编制与用工计划",
+    "digest": "8d2b95fb6d248a5c54dd6211753b69d13cf0df7999a5a2296bf46fa21ea33dc5",
+    "department": "人力资源部",
+    "version": 1
+  },
+  {
+    "name": "员工考勤异常月度核对",
+    "digest": "310a502f91977a29e6419088b776b5fbccd3b5e0c2fe1c9e5e70193b1040f3ae",
+    "department": "人力资源部",
+    "version": 1
+  },
+  {
+    "name": "岗位说明书编制与版本维护",
+    "digest": "82ecac00114fbbba1d35ec032543fb7282e971c9e6c29d2cd88bf7f697782825",
+    "department": "人力资源部",
+    "version": 1
+  },
+  {
+    "name": "绩效周期校准与申诉记录",
+    "digest": "a7e09279d240fc62dc81a86d9062ba1f3b8567db0145d764e10ed302a6138556",
+    "department": "人力资源部",
+    "version": 1
+  },
+  {
+    "name": "员工福利资格与名单复核",
+    "digest": "fdf5ff544e0af133e27311ceb24821d66ade0d668405397f992a6a42fbabd8fa",
+    "department": "人力资源部",
+    "version": 1
+  },
+  {
+    "name": "员工沟通事项受理与跟进",
+    "digest": "543594453edea4ab4909e8cb7aabb8f833395c23d2dfb4fc7285772e39a2645e",
+    "department": "人力资源部",
+    "version": 1
+  },
+  {
+    "name": "人力资源月报编制与口径校验",
+    "digest": "a8984fae681b3970f083857a5eb993c56eca207d831447aed7279955256dc90f",
+    "department": "人力资源部",
+    "version": 1
+  },
+  {
+    "name": "银行存款对账与未达账项处理",
+    "digest": "ddc8171c0434be8f0b956fb0b03b804bab560315d2e82a27aa78512112626bf9",
+    "department": "财务部",
+    "version": 1
+  },
+  {
+    "name": "销项发票申请与红冲复核",
+    "digest": "ac84b2a478da80574962e1404ed8389bf8777c8e28d8af75783cd038c892424b",
+    "department": "财务部",
+    "version": 1
+  },
+  {
+    "name": "固定资产入账与折旧复核",
+    "digest": "17cf89f78cbc90bc30c29c17c3e8b3a0c19af30181676d94024d1f5cecc17530",
+    "department": "财务部",
+    "version": 1
+  },
+  {
+    "name": "客户预收款认领与冲销",
+    "digest": "758aae64bfa8d9b060a187188bf2835658fb41dc29449a09ef8ddb4287ab54f2",
+    "department": "财务部",
+    "version": 1
+  },
+  {
+    "name": "费用预提与次期冲回",
+    "digest": "0a64932b682e91ceff5671a3e9b618ed5a4bf265297e8e7b971299cb0f235734",
+    "department": "财务部",
+    "version": 1
+  },
+  {
+    "name": "资金预测与收支差异跟踪",
+    "digest": "9e3068447d286327dcb37486c2d4940394ba00fa3eee414d6c13119446f6ba69",
+    "department": "财务部",
+    "version": 1
+  },
+  {
+    "name": "低值易耗品财务核算与盘亏复核",
+    "digest": "82a64b527bac33f7baff6537b231e1d25e27c7b4c554640ba5040f421a946aaa",
+    "department": "财务部",
+    "version": 1
+  },
+  {
+    "name": "办公区域座位调整与启用",
+    "digest": "7ceeabce25e313c25637a7ee389ec4af0445887b73d3a5f45817b267729a0c9e",
+    "department": "行政部",
+    "version": 1
+  },
+  {
+    "name": "物业服务报修与验收",
+    "digest": "1e4e3ded8e8d7580b1f7c678afb899ed5acee6bf4ad5105e38957e220bf404ec",
+    "department": "行政部",
+    "version": 1
+  },
+  {
+    "name": "公车预约调度与车辆交接",
+    "digest": "cfe3bc8dce6605dd9d6b783c2753c7bed1bcae3505e2f01932f536eeedb0c42d",
+    "department": "行政部",
+    "version": 1
+  },
+  {
+    "name": "办公门禁卡发放与遗失受理",
+    "digest": "8a1a1303c18c607358030381e837972b087367991bd3aebfb291b89dc1ed4a24",
+    "department": "行政部",
+    "version": 1
+  },
+  {
+    "name": "办公场地搬迁协调与清点",
+    "digest": "142e93c4abacb6385413a30fbc8dce88022eed772f89196eebc840a0e74bdffd",
+    "department": "行政部",
+    "version": 1
+  },
+  {
+    "name": "保洁巡查与服务整改",
+    "digest": "1ab672327bf85d1f79833b1c05dee8572d2c2eb2eab10d61ae38e466da8a0d83",
+    "department": "行政部",
+    "version": 1
+  },
+  {
+    "name": "纸质档案借阅与回收登记",
+    "digest": "38f3d67ce976df0afa6420246395d2a67a6f8dd6fbf84cdc00de56a832045c31",
+    "department": "行政部",
+    "version": 1
+  },
+  {
+    "name": "技术方案评审与决议记录",
+    "digest": "bf1742ffede6acb547b1eddadf06b595833c17a6e551443472defff235e61de3",
+    "department": "研发部",
+    "version": 1
+  },
+  {
+    "name": "数据字段变更与兼容验证",
+    "digest": "82d55a0a9a266442952dbd28975effcb6ac901fc35403627989dbc2762df283c",
+    "department": "研发部",
+    "version": 1
+  },
+  {
+    "name": "研发测试数据申请与清理",
+    "digest": "8a7a19ab80ebd70eb91d019798668ebeca4a50f2b8c2451a14f4dfe900298a2c",
+    "department": "研发部",
+    "version": 1
+  },
+  {
+    "name": "版本变更说明与用户影响核验",
+    "digest": "0e9fc5499fb2361e1af5d28d7e298acfe0b7bd40f3e416e9fd1b965bb40cdf40",
+    "department": "研发部",
+    "version": 1
+  },
+  {
+    "name": "性能基线与容量验证",
+    "digest": "41e2acd8d461227c03299a1001febd590ec2249246e733524a76456706647b25",
+    "department": "研发部",
+    "version": 1
+  },
+  {
+    "name": "第三方组件许可与交付清单",
+    "digest": "a79d24134d0bc0ff53e3ca09015eaef0f52c16d5619eef2cca5fa20e4c4ee42a",
+    "department": "研发部",
+    "version": 1
+  },
+  {
+    "name": "跨版本功能停用与迁移确认",
+    "digest": "b2d545714ad58482b975ec1b6ba93f5cb640d839c2f2710bb0ad5f45a2643ce6",
+    "department": "研发部",
+    "version": 1
+  },
+  {
+    "name": "容量巡检与资源扩容申请",
+    "digest": "15a29cac2027a44e88b6df8cba97bddae8f72d7fda405d2960484a649aefeab0",
+    "department": "运维部",
+    "version": 1
+  },
+  {
+    "name": "证书到期台账与续期确认",
+    "digest": "66e61b3df6b46a916656c45b6e4298c66f68a960e36f499990024f7e7d007a6c",
+    "department": "运维部",
+    "version": 1
+  },
+  {
+    "name": "运维日志留存与调阅登记",
+    "digest": "53d3d7a7b631810d8562daa8ebdea3cc724df4dfee42065a93e06514e07b87ec",
+    "department": "运维部",
+    "version": 1
+  },
+  {
+    "name": "作业调度异常与补跑验收",
+    "digest": "75f4c40d13f187fdf7c75561b4eedd4b998b52205ff5e70ed62a3fee0bb76b94",
+    "department": "运维部",
+    "version": 1
+  },
+  {
+    "name": "监控采集缺口与恢复核对",
+    "digest": "c0b549967141adb322a060e7322b9bfcd114312810a1e8437c0a9c80ae6807e0",
+    "department": "运维部",
+    "version": 1
+  },
+  {
+    "name": "配置项台账与实际状态核对",
+    "digest": "388a4bf42a19447d57f8d281147e4af76dffcb1ebcf6a94e1fcafee8a1994750",
+    "department": "运维部",
+    "version": 1
+  },
+  {
+    "name": "故障复盘与整改验收",
+    "digest": "cc7f7071b90ec16e00fa462842048574732dbdd5a28de2365cdf79abe28a809d",
+    "department": "运维部",
+    "version": 1
+  },
+  {
+    "name": "客户线索登记与重复分配处理",
+    "digest": "0a85b56c44674ea83024bc51e0c15804122cf3be6a9a18cb1a2a292f6939acf1",
+    "department": "销售部",
+    "version": 1
+  },
+  {
+    "name": "产品试用申请与到期回访",
+    "digest": "fa6be59a0bb217940cf125f67e50f3604bff3e2bba71c9a4eb0b2dba675913b9",
+    "department": "销售部",
+    "version": 1
+  },
+  {
+    "name": "续约机会识别与商务交接",
+    "digest": "3ef0d5f7d4e2fed2ebd0daab1af7529e86d426cf88858ecb04dff8c56a6aad23",
+    "department": "销售部",
+    "version": 1
+  },
+  {
+    "name": "商机评审与失单复盘",
+    "digest": "de570e790d1eeb08c27991e72689bde02013526309a0e95e5083b2031ab8f05e",
+    "department": "销售部",
+    "version": 1
+  },
+  {
+    "name": "销售预测填报与偏差说明",
+    "digest": "b8e66d9a7bf85dbdd289104aa2254c1f1fb4de098bdb93c9d0758537e19572f1",
+    "department": "销售部",
+    "version": 1
+  },
+  {
+    "name": "客户商务承诺登记与确认",
+    "digest": "8182a34e389c2d1aa7f0926ebb77e071a3d876d5882dffc34713ab205b88369f",
+    "department": "销售部",
+    "version": 1
+  },
+  {
+    "name": "销售样品借用与回收",
+    "digest": "64dbfe930fff3e04cd1c1ad4f945fb357bab075ea1da732a1d971bce4a448ece",
+    "department": "销售部",
+    "version": 1
+  },
+  {
+    "name": "采购需求受理与规格澄清",
+    "digest": "5f91dc13de1c14a137c112fe5890c203531890ff9754d1b342742ce2ac20e630",
+    "department": "采购部",
+    "version": 1
+  },
+  {
+    "name": "供应商交期跟催与延期处理",
+    "digest": "10aeacdd2ef7a88b4c94c825a27da08a73b054910e1d4025c41c1fe4a7dd4c8a",
+    "department": "采购部",
+    "version": 1
+  },
+  {
+    "name": "送样验证与采购放行",
+    "digest": "e79dd13c8e15c825f7b20f626e42b96a4f7d05e2e2abb1b48557940b80e05afc",
+    "department": "采购部",
+    "version": 1
+  },
+  {
+    "name": "采购合同交付条款核验",
+    "digest": "bb93e63d1b60d0220227f09ea650ce2e01b831292bcbdb3566e3969e7303084a",
+    "department": "采购部",
+    "version": 1
+  },
+  {
+    "name": "收货验收凭证与对账交接",
+    "digest": "952600b982fd2a20c00ab93a444df0ba37aa53de1199d198b373820a64b94ea0",
+    "department": "采购部",
+    "version": 1
+  },
+  {
+    "name": "供应商变更通知与影响复核",
+    "digest": "87ef6f19be475e8cff764740dae9030ceb36da5d63339019caca1c404dd8f00e",
+    "department": "采购部",
+    "version": 1
+  },
+  {
+    "name": "框架协议余额与到期提醒",
+    "digest": "544c36ec41b9bb403a4ec3fb16a1e892a7b7dcd90bc29c760cc0ffba117c82e1",
+    "department": "采购部",
+    "version": 1
+  },
+  {
+    "name": "新客户服务交接与联系人核对",
+    "digest": "5a6da730033ed76d38a2cdca838d089fedd24e5d12297ad67d60ee977508d562",
+    "department": "客户服务部",
+    "version": 1
+  },
+  {
+    "name": "产品使用咨询与指引复用",
+    "digest": "fd4d37c226539dac18528c57317fa989bb96c5437e461ba9f89c0ca22d575114",
+    "department": "客户服务部",
+    "version": 1
+  },
+  {
+    "name": "重复客户工单合并与通知",
+    "digest": "39400271d0ed80969257a33e08c82c5245102cc541cbe227859281f3b09f6cf0",
+    "department": "客户服务部",
+    "version": 1
+  },
+  {
+    "name": "客户服务承诺回查与交付验证",
+    "digest": "ee353c0b9ac45b8c3a666de09781c268502eacb1777bfe3d318a1a3c3cda6045",
+    "department": "客户服务部",
+    "version": 1
+  },
+  {
+    "name": "客户现场问题与远程协查记录",
+    "digest": "3b8bd968623ab4db003383b3fe78a881273235743addd7f001baa2124b99c6e7",
+    "department": "客户服务部",
+    "version": 1
+  },
+  {
+    "name": "服务暂停与恢复沟通",
+    "digest": "4673a0ca72bd66b4017caf878d97e251aa3574f3bc1e9a40ff616bc48aa13916",
+    "department": "客户服务部",
+    "version": 1
+  },
+  {
+    "name": "客户月度服务报告复核",
+    "digest": "17641f04b4686fe8fb8a4405fe54ee6371024e4b7b75e045979a8dc1beb971b1",
+    "department": "客户服务部",
+    "version": 1
+  }
+]

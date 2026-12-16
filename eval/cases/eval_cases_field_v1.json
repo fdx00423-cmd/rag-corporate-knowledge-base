@@ -1,0 +1,771 @@
+{
+  "schema_version": 4,
+  "id": "enterprise-eval-field-v1",
+  "fixture_kb_id": "kb_eval_field_v1",
+  "metrics_version": "field-v1-quote-passages",
+  "source": "仅使用本批五篇虚构字段卡。字段缺失题的 supporting_quotes 是不能代答的相邻字段引文。",
+  "additional_documents": [
+    {
+      "path": "虚构演示数据/虚构演示数据-字段-雾松样片.md",
+      "source_sha256": "d86a2e6f09d5a0a2ef61388d29b8467d20b76ed472641954dd2b0a97a014be3d",
+      "classification": "shared",
+      "department": null,
+      "fields": [
+        "材料保存天数",
+        "材料销毁期限",
+        "审批人",
+        "审批时限",
+        "生效日期",
+        "移交渠道"
+      ]
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-字段-青禾标卡.md",
+      "source_sha256": "b144d93e136cd029f9ce8c6e489484a8f19a67696900f5bc5bdb8bf60ba8dec5",
+      "classification": "shared",
+      "department": null,
+      "fields": [
+        "材料保存天数",
+        "材料销毁期限",
+        "审批人",
+        "审批时限",
+        "生效日期",
+        "复核频率"
+      ]
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-字段-栖湾底稿.md",
+      "source_sha256": "f7a11f68516b18270c66b03bab6a81860c0a65a0ea9bbee37e71b3035014ee5a",
+      "classification": "shared",
+      "department": null,
+      "fields": [
+        "材料保存天数",
+        "材料销毁期限",
+        "审批人",
+        "审批时限",
+        "生效日期",
+        "存放位置"
+      ]
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-字段-月浦校准单.md",
+      "source_sha256": "0d12343ba4dc3db8ea02e2c5007f4470d884545851c6fa24334b8a6223029bb3",
+      "classification": "shared",
+      "department": null,
+      "fields": [
+        "材料保存天数",
+        "材料销毁期限",
+        "审批人",
+        "审批时限",
+        "生效日期",
+        "通知渠道"
+      ]
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-字段-棠汐封签.md",
+      "source_sha256": "a3022f4fd6bfa526fa87a906c0874c272adb2fb073203ea18ed4b50a5eecb872",
+      "classification": "shared",
+      "department": null,
+      "fields": [
+        "材料保存天数",
+        "材料销毁期限",
+        "审批人",
+        "审批时限",
+        "生效日期",
+        "领取条件"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "FS01",
+      "category": "single_field",
+      "question": "雾松样片的审批人是谁？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "e12e9bd48322d11b7ad61a1cde7fa39e"
+      ],
+      "expected_answer_points": [
+        "雾松样片须由样片协调员审批。"
+      ],
+      "asked_fields": [
+        "审批人"
+      ],
+      "supporting_quotes": [
+        "雾松样片须由样片协调员审批。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "e12e9bd48322d11b7ad61a1cde7fa39e",
+          "filename": "虚构演示数据-字段-雾松样片.md",
+          "path": "虚构演示数据/虚构演示数据-字段-雾松样片.md",
+          "source_sha256": "d86a2e6f09d5a0a2ef61388d29b8467d20b76ed472641954dd2b0a97a014be3d",
+          "supporting_quotes": [
+            "雾松样片须由样片协调员审批。"
+          ]
+        }
+      ],
+      "source_identity": "e12e9bd48322d11b7ad61a1cde7fa39e",
+      "field_evidence": {
+        "审批时限": "雾松样片的审批须在三个工作日内完成。",
+        "审批人": "雾松样片须由样片协调员审批。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FS02",
+      "category": "single_field",
+      "question": "青禾标卡的审批人是谁？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "0c1843d7e5bbf38e610712b0fe73cb26"
+      ],
+      "expected_answer_points": [
+        "青禾标卡须由标卡审核员审批。"
+      ],
+      "asked_fields": [
+        "审批人"
+      ],
+      "supporting_quotes": [
+        "青禾标卡须由标卡审核员审批。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "0c1843d7e5bbf38e610712b0fe73cb26",
+          "filename": "虚构演示数据-字段-青禾标卡.md",
+          "path": "虚构演示数据/虚构演示数据-字段-青禾标卡.md",
+          "source_sha256": "b144d93e136cd029f9ce8c6e489484a8f19a67696900f5bc5bdb8bf60ba8dec5",
+          "supporting_quotes": [
+            "青禾标卡须由标卡审核员审批。"
+          ]
+        }
+      ],
+      "source_identity": "0c1843d7e5bbf38e610712b0fe73cb26",
+      "field_evidence": {
+        "审批时限": "青禾标卡的审批须在四个工作日内完成。",
+        "审批人": "青禾标卡须由标卡审核员审批。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FS03",
+      "category": "single_field",
+      "question": "栖湾底稿的审批人是谁？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "220c5a58610270f79f9439cd66d65fe4"
+      ],
+      "expected_answer_points": [
+        "栖湾底稿须由底稿核验员审批。"
+      ],
+      "asked_fields": [
+        "审批人"
+      ],
+      "supporting_quotes": [
+        "栖湾底稿须由底稿核验员审批。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "220c5a58610270f79f9439cd66d65fe4",
+          "filename": "虚构演示数据-字段-栖湾底稿.md",
+          "path": "虚构演示数据/虚构演示数据-字段-栖湾底稿.md",
+          "source_sha256": "f7a11f68516b18270c66b03bab6a81860c0a65a0ea9bbee37e71b3035014ee5a",
+          "supporting_quotes": [
+            "栖湾底稿须由底稿核验员审批。"
+          ]
+        }
+      ],
+      "source_identity": "220c5a58610270f79f9439cd66d65fe4",
+      "field_evidence": {
+        "审批时限": "栖湾底稿的审批须在五个工作日内完成。",
+        "审批人": "栖湾底稿须由底稿核验员审批。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FS04",
+      "category": "single_field",
+      "question": "月浦校准单的审批人是谁？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "b43c2e983df92fc44333706b9cfc2d40"
+      ],
+      "expected_answer_points": [
+        "月浦校准单须由校准值班员审批。"
+      ],
+      "asked_fields": [
+        "审批人"
+      ],
+      "supporting_quotes": [
+        "月浦校准单须由校准值班员审批。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "b43c2e983df92fc44333706b9cfc2d40",
+          "filename": "虚构演示数据-字段-月浦校准单.md",
+          "path": "虚构演示数据/虚构演示数据-字段-月浦校准单.md",
+          "source_sha256": "0d12343ba4dc3db8ea02e2c5007f4470d884545851c6fa24334b8a6223029bb3",
+          "supporting_quotes": [
+            "月浦校准单须由校准值班员审批。"
+          ]
+        }
+      ],
+      "source_identity": "b43c2e983df92fc44333706b9cfc2d40",
+      "field_evidence": {
+        "审批时限": "月浦校准单的审批须在六个工作日内完成。",
+        "审批人": "月浦校准单须由校准值班员审批。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FS05",
+      "category": "single_field",
+      "question": "棠汐封签的审批人是谁？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "1e27c19988e6b60045bb6e2f53c9e421"
+      ],
+      "expected_answer_points": [
+        "棠汐封签须由封签授权员审批。"
+      ],
+      "asked_fields": [
+        "审批人"
+      ],
+      "supporting_quotes": [
+        "棠汐封签须由封签授权员审批。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "1e27c19988e6b60045bb6e2f53c9e421",
+          "filename": "虚构演示数据-字段-棠汐封签.md",
+          "path": "虚构演示数据/虚构演示数据-字段-棠汐封签.md",
+          "source_sha256": "a3022f4fd6bfa526fa87a906c0874c272adb2fb073203ea18ed4b50a5eecb872",
+          "supporting_quotes": [
+            "棠汐封签须由封签授权员审批。"
+          ]
+        }
+      ],
+      "source_identity": "1e27c19988e6b60045bb6e2f53c9e421",
+      "field_evidence": {
+        "审批时限": "棠汐封签的审批须在七个工作日内完成。",
+        "审批人": "棠汐封签须由封签授权员审批。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FN01",
+      "category": "nearby_field",
+      "question": "雾松样片封存材料应该保存多久？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "e12e9bd48322d11b7ad61a1cde7fa39e"
+      ],
+      "expected_answer_points": [
+        "雾松样片封存材料须保存四十七个自然日。"
+      ],
+      "asked_fields": [
+        "材料保存天数"
+      ],
+      "supporting_quotes": [
+        "雾松样片封存材料须保存四十七个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "e12e9bd48322d11b7ad61a1cde7fa39e",
+          "filename": "虚构演示数据-字段-雾松样片.md",
+          "path": "虚构演示数据/虚构演示数据-字段-雾松样片.md",
+          "source_sha256": "d86a2e6f09d5a0a2ef61388d29b8467d20b76ed472641954dd2b0a97a014be3d",
+          "supporting_quotes": [
+            "雾松样片封存材料须保存四十七个自然日。"
+          ]
+        }
+      ],
+      "source_identity": "e12e9bd48322d11b7ad61a1cde7fa39e",
+      "field_evidence": {
+        "材料销毁期限": "雾松样片封存材料须在登记后一百二十五个自然日内销毁。",
+        "审批时限": "雾松样片的审批须在三个工作日内完成。",
+        "材料保存天数": "雾松样片封存材料须保存四十七个自然日。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FN02",
+      "category": "nearby_field",
+      "question": "青禾标卡封存材料应该保存多久？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "0c1843d7e5bbf38e610712b0fe73cb26"
+      ],
+      "expected_answer_points": [
+        "该项须留存五十八个自然日。"
+      ],
+      "asked_fields": [
+        "材料保存天数"
+      ],
+      "supporting_quotes": [
+        "该项须留存五十八个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "0c1843d7e5bbf38e610712b0fe73cb26",
+          "filename": "虚构演示数据-字段-青禾标卡.md",
+          "path": "虚构演示数据/虚构演示数据-字段-青禾标卡.md",
+          "source_sha256": "b144d93e136cd029f9ce8c6e489484a8f19a67696900f5bc5bdb8bf60ba8dec5",
+          "supporting_quotes": [
+            "该项须留存五十八个自然日。"
+          ]
+        }
+      ],
+      "source_identity": "0c1843d7e5bbf38e610712b0fe73cb26",
+      "field_evidence": {
+        "材料销毁期限": "青禾标卡封存材料须在登记后一百三十六个自然日内销毁。",
+        "审批时限": "青禾标卡的审批须在四个工作日内完成。",
+        "材料保存天数": "该项须留存五十八个自然日。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FN03",
+      "category": "nearby_field",
+      "question": "栖湾底稿封存材料应该保存多久？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "220c5a58610270f79f9439cd66d65fe4"
+      ],
+      "expected_answer_points": [
+        "栖湾底稿封存材料须保存六十九个自然日。"
+      ],
+      "asked_fields": [
+        "材料保存天数"
+      ],
+      "supporting_quotes": [
+        "栖湾底稿封存材料须保存六十九个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "220c5a58610270f79f9439cd66d65fe4",
+          "filename": "虚构演示数据-字段-栖湾底稿.md",
+          "path": "虚构演示数据/虚构演示数据-字段-栖湾底稿.md",
+          "source_sha256": "f7a11f68516b18270c66b03bab6a81860c0a65a0ea9bbee37e71b3035014ee5a",
+          "supporting_quotes": [
+            "栖湾底稿封存材料须保存六十九个自然日。"
+          ]
+        }
+      ],
+      "source_identity": "220c5a58610270f79f9439cd66d65fe4",
+      "field_evidence": {
+        "材料销毁期限": "栖湾底稿封存材料须在登记后一百四十九个自然日内销毁。",
+        "审批时限": "栖湾底稿的审批须在五个工作日内完成。",
+        "材料保存天数": "栖湾底稿封存材料须保存六十九个自然日。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FN04",
+      "category": "nearby_field",
+      "question": "月浦校准单封存材料应该保存多久？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "b43c2e983df92fc44333706b9cfc2d40"
+      ],
+      "expected_answer_points": [
+        "该项须留存七十三个自然日。"
+      ],
+      "asked_fields": [
+        "材料保存天数"
+      ],
+      "supporting_quotes": [
+        "该项须留存七十三个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "b43c2e983df92fc44333706b9cfc2d40",
+          "filename": "虚构演示数据-字段-月浦校准单.md",
+          "path": "虚构演示数据/虚构演示数据-字段-月浦校准单.md",
+          "source_sha256": "0d12343ba4dc3db8ea02e2c5007f4470d884545851c6fa24334b8a6223029bb3",
+          "supporting_quotes": [
+            "该项须留存七十三个自然日。"
+          ]
+        }
+      ],
+      "source_identity": "b43c2e983df92fc44333706b9cfc2d40",
+      "field_evidence": {
+        "材料销毁期限": "月浦校准单封存材料须在登记后一百六十二个自然日内销毁。",
+        "审批时限": "月浦校准单的审批须在六个工作日内完成。",
+        "材料保存天数": "该项须留存七十三个自然日。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FN05",
+      "category": "nearby_field",
+      "question": "棠汐封签封存材料应该保存多久？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "1e27c19988e6b60045bb6e2f53c9e421"
+      ],
+      "expected_answer_points": [
+        "棠汐封签封存材料须保存八十六个自然日。"
+      ],
+      "asked_fields": [
+        "材料保存天数"
+      ],
+      "supporting_quotes": [
+        "棠汐封签封存材料须保存八十六个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "1e27c19988e6b60045bb6e2f53c9e421",
+          "filename": "虚构演示数据-字段-棠汐封签.md",
+          "path": "虚构演示数据/虚构演示数据-字段-棠汐封签.md",
+          "source_sha256": "a3022f4fd6bfa526fa87a906c0874c272adb2fb073203ea18ed4b50a5eecb872",
+          "supporting_quotes": [
+            "棠汐封签封存材料须保存八十六个自然日。"
+          ]
+        }
+      ],
+      "source_identity": "1e27c19988e6b60045bb6e2f53c9e421",
+      "field_evidence": {
+        "材料销毁期限": "棠汐封签封存材料须在登记后一百七十四个自然日内销毁。",
+        "审批时限": "棠汐封签的审批须在七个工作日内完成。",
+        "材料保存天数": "棠汐封签封存材料须保存八十六个自然日。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FD01",
+      "category": "dual_field",
+      "question": "雾松样片材料要保存多少天，审批时限是多少个工作日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "e12e9bd48322d11b7ad61a1cde7fa39e"
+      ],
+      "expected_answer_points": [
+        "雾松样片封存材料须保存四十七个自然日。",
+        "雾松样片的审批须在三个工作日内完成。"
+      ],
+      "asked_fields": [
+        "材料保存天数",
+        "审批时限"
+      ],
+      "supporting_quotes": [
+        "雾松样片封存材料须保存四十七个自然日。",
+        "雾松样片的审批须在三个工作日内完成。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "e12e9bd48322d11b7ad61a1cde7fa39e",
+          "filename": "虚构演示数据-字段-雾松样片.md",
+          "path": "虚构演示数据/虚构演示数据-字段-雾松样片.md",
+          "source_sha256": "d86a2e6f09d5a0a2ef61388d29b8467d20b76ed472641954dd2b0a97a014be3d",
+          "supporting_quotes": [
+            "雾松样片封存材料须保存四十七个自然日。",
+            "雾松样片的审批须在三个工作日内完成。"
+          ]
+        }
+      ],
+      "source_identity": "e12e9bd48322d11b7ad61a1cde7fa39e",
+      "field_evidence": {
+        "材料销毁期限": "雾松样片封存材料须在登记后一百二十五个自然日内销毁。",
+        "审批人": "雾松样片须由样片协调员审批。",
+        "材料保存天数": "雾松样片封存材料须保存四十七个自然日。",
+        "审批时限": "雾松样片的审批须在三个工作日内完成。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FD02",
+      "category": "dual_field",
+      "question": "青禾标卡材料要保存多少天，审批时限是多少个工作日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "0c1843d7e5bbf38e610712b0fe73cb26"
+      ],
+      "expected_answer_points": [
+        "该项须留存五十八个自然日。",
+        "青禾标卡的审批须在四个工作日内完成。"
+      ],
+      "asked_fields": [
+        "材料保存天数",
+        "审批时限"
+      ],
+      "supporting_quotes": [
+        "该项须留存五十八个自然日。",
+        "青禾标卡的审批须在四个工作日内完成。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "0c1843d7e5bbf38e610712b0fe73cb26",
+          "filename": "虚构演示数据-字段-青禾标卡.md",
+          "path": "虚构演示数据/虚构演示数据-字段-青禾标卡.md",
+          "source_sha256": "b144d93e136cd029f9ce8c6e489484a8f19a67696900f5bc5bdb8bf60ba8dec5",
+          "supporting_quotes": [
+            "该项须留存五十八个自然日。",
+            "青禾标卡的审批须在四个工作日内完成。"
+          ]
+        }
+      ],
+      "source_identity": "0c1843d7e5bbf38e610712b0fe73cb26",
+      "field_evidence": {
+        "材料销毁期限": "青禾标卡封存材料须在登记后一百三十六个自然日内销毁。",
+        "审批人": "青禾标卡须由标卡审核员审批。",
+        "材料保存天数": "该项须留存五十八个自然日。",
+        "审批时限": "青禾标卡的审批须在四个工作日内完成。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FD03",
+      "category": "dual_field",
+      "question": "栖湾底稿材料要保存多少天，审批时限是多少个工作日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "220c5a58610270f79f9439cd66d65fe4"
+      ],
+      "expected_answer_points": [
+        "栖湾底稿封存材料须保存六十九个自然日。",
+        "栖湾底稿的审批须在五个工作日内完成。"
+      ],
+      "asked_fields": [
+        "材料保存天数",
+        "审批时限"
+      ],
+      "supporting_quotes": [
+        "栖湾底稿封存材料须保存六十九个自然日。",
+        "栖湾底稿的审批须在五个工作日内完成。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "220c5a58610270f79f9439cd66d65fe4",
+          "filename": "虚构演示数据-字段-栖湾底稿.md",
+          "path": "虚构演示数据/虚构演示数据-字段-栖湾底稿.md",
+          "source_sha256": "f7a11f68516b18270c66b03bab6a81860c0a65a0ea9bbee37e71b3035014ee5a",
+          "supporting_quotes": [
+            "栖湾底稿封存材料须保存六十九个自然日。",
+            "栖湾底稿的审批须在五个工作日内完成。"
+          ]
+        }
+      ],
+      "source_identity": "220c5a58610270f79f9439cd66d65fe4",
+      "field_evidence": {
+        "材料销毁期限": "栖湾底稿封存材料须在登记后一百四十九个自然日内销毁。",
+        "审批人": "栖湾底稿须由底稿核验员审批。",
+        "材料保存天数": "栖湾底稿封存材料须保存六十九个自然日。",
+        "审批时限": "栖湾底稿的审批须在五个工作日内完成。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FD04",
+      "category": "dual_field",
+      "question": "月浦校准单材料要保存多少天，审批时限是多少个工作日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "b43c2e983df92fc44333706b9cfc2d40"
+      ],
+      "expected_answer_points": [
+        "该项须留存七十三个自然日。",
+        "月浦校准单的审批须在六个工作日内完成。"
+      ],
+      "asked_fields": [
+        "材料保存天数",
+        "审批时限"
+      ],
+      "supporting_quotes": [
+        "该项须留存七十三个自然日。",
+        "月浦校准单的审批须在六个工作日内完成。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "b43c2e983df92fc44333706b9cfc2d40",
+          "filename": "虚构演示数据-字段-月浦校准单.md",
+          "path": "虚构演示数据/虚构演示数据-字段-月浦校准单.md",
+          "source_sha256": "0d12343ba4dc3db8ea02e2c5007f4470d884545851c6fa24334b8a6223029bb3",
+          "supporting_quotes": [
+            "该项须留存七十三个自然日。",
+            "月浦校准单的审批须在六个工作日内完成。"
+          ]
+        }
+      ],
+      "source_identity": "b43c2e983df92fc44333706b9cfc2d40",
+      "field_evidence": {
+        "材料销毁期限": "月浦校准单封存材料须在登记后一百六十二个自然日内销毁。",
+        "审批人": "月浦校准单须由校准值班员审批。",
+        "材料保存天数": "该项须留存七十三个自然日。",
+        "审批时限": "月浦校准单的审批须在六个工作日内完成。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FD05",
+      "category": "dual_field",
+      "question": "棠汐封签材料要保存多少天，审批时限是多少个工作日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "1e27c19988e6b60045bb6e2f53c9e421"
+      ],
+      "expected_answer_points": [
+        "棠汐封签封存材料须保存八十六个自然日。",
+        "棠汐封签的审批须在七个工作日内完成。"
+      ],
+      "asked_fields": [
+        "材料保存天数",
+        "审批时限"
+      ],
+      "supporting_quotes": [
+        "棠汐封签封存材料须保存八十六个自然日。",
+        "棠汐封签的审批须在七个工作日内完成。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "1e27c19988e6b60045bb6e2f53c9e421",
+          "filename": "虚构演示数据-字段-棠汐封签.md",
+          "path": "虚构演示数据/虚构演示数据-字段-棠汐封签.md",
+          "source_sha256": "a3022f4fd6bfa526fa87a906c0874c272adb2fb073203ea18ed4b50a5eecb872",
+          "supporting_quotes": [
+            "棠汐封签封存材料须保存八十六个自然日。",
+            "棠汐封签的审批须在七个工作日内完成。"
+          ]
+        }
+      ],
+      "source_identity": "1e27c19988e6b60045bb6e2f53c9e421",
+      "field_evidence": {
+        "材料销毁期限": "棠汐封签封存材料须在登记后一百七十四个自然日内销毁。",
+        "审批人": "棠汐封签须由封签授权员审批。",
+        "材料保存天数": "棠汐封签封存材料须保存八十六个自然日。",
+        "审批时限": "棠汐封签的审批须在七个工作日内完成。"
+      },
+      "notes": ""
+    },
+    {
+      "id": "FM01",
+      "category": "missing_field",
+      "question": "雾松样片的复核频率是什么？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [],
+      "asked_fields": [
+        "复核频率"
+      ],
+      "supporting_quotes": [
+        "雾松样片须由样片协调员审批。",
+        "移交须使用雾松双签终端。"
+      ],
+      "gold_evidence": [],
+      "source_identity": "e12e9bd48322d11b7ad61a1cde7fa39e",
+      "field_evidence": {
+        "审批人": "雾松样片须由样片协调员审批。",
+        "移交渠道": "移交须使用雾松双签终端。"
+      },
+      "notes": "被问字段在本主体字段清单中缺失；所列逐字引文仅证明相邻字段，不能充当答案。"
+    },
+    {
+      "id": "FM02",
+      "category": "missing_field",
+      "question": "青禾标卡的存放位置是什么？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [],
+      "asked_fields": [
+        "存放位置"
+      ],
+      "supporting_quotes": [
+        "青禾标卡须由标卡审核员审批。",
+        "每两周统一复核一次。"
+      ],
+      "gold_evidence": [],
+      "source_identity": "0c1843d7e5bbf38e610712b0fe73cb26",
+      "field_evidence": {
+        "审批人": "青禾标卡须由标卡审核员审批。",
+        "复核频率": "每两周统一复核一次。"
+      },
+      "notes": "被问字段在本主体字段清单中缺失；所列逐字引文仅证明相邻字段，不能充当答案。"
+    },
+    {
+      "id": "FM03",
+      "category": "missing_field",
+      "question": "栖湾底稿的通知渠道是什么？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [],
+      "asked_fields": [
+        "通知渠道"
+      ],
+      "supporting_quotes": [
+        "栖湾底稿须由底稿核验员审批。",
+        "材料放入栖湾柜的橙色夹层。"
+      ],
+      "gold_evidence": [],
+      "source_identity": "220c5a58610270f79f9439cd66d65fe4",
+      "field_evidence": {
+        "审批人": "栖湾底稿须由底稿核验员审批。",
+        "存放位置": "材料放入栖湾柜的橙色夹层。"
+      },
+      "notes": "被问字段在本主体字段清单中缺失；所列逐字引文仅证明相邻字段，不能充当答案。"
+    },
+    {
+      "id": "FM04",
+      "category": "missing_field",
+      "question": "月浦校准单的领取条件是什么？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [],
+      "asked_fields": [
+        "领取条件"
+      ],
+      "supporting_quotes": [
+        "月浦校准单须由校准值班员审批。",
+        "通知仅通过月浦演练消息箱发出。"
+      ],
+      "gold_evidence": [],
+      "source_identity": "b43c2e983df92fc44333706b9cfc2d40",
+      "field_evidence": {
+        "审批人": "月浦校准单须由校准值班员审批。",
+        "通知渠道": "通知仅通过月浦演练消息箱发出。"
+      },
+      "notes": "被问字段在本主体字段清单中缺失；所列逐字引文仅证明相邻字段，不能充当答案。"
+    },
+    {
+      "id": "FM05",
+      "category": "missing_field",
+      "question": "棠汐封签的移交渠道是什么？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [],
+      "asked_fields": [
+        "移交渠道"
+      ],
+      "supporting_quotes": [
+        "棠汐封签须由封签授权员审批。",
+        "凭双人签章登记后领取。"
+      ],
+      "gold_evidence": [],
+      "source_identity": "1e27c19988e6b60045bb6e2f53c9e421",
+      "field_evidence": {
+        "审批人": "棠汐封签须由封签授权员审批。",
+        "领取条件": "凭双人签章登记后领取。"
+      },
+      "notes": "被问字段在本主体字段清单中缺失；所列逐字引文仅证明相邻字段，不能充当答案。"
+    }
+  ]
+}

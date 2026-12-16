@@ -1,0 +1,33 @@
+{
+  "id": "business-mini-v1",
+  "corpus_sha256": "6a10c809afb2de0b1f25299b62e68a55b2b8443de8e35af7472cdbbc410f5851",
+  "cases": [
+    {
+      "id": "M01",
+      "category": "literal",
+      "department": null,
+      "question": "海桐实验室访客预约必须至少提前几个工作日提交？",
+      "expected_action": "answer",
+      "expected_doc_ids": ["访客预约.md"],
+      "expected_answer_points": ["至少提前3个工作日"],
+      "supporting_quotes": ["海桐实验室访客预约必须至少提前3个工作日提交。"]
+    },
+    {
+      "id": "M02",
+      "category": "literal",
+      "department": null,
+      "question": "银杉设备借用由谁审批？",
+      "expected_action": "answer",
+      "expected_doc_ids": ["设备借用.md"],
+      "expected_answer_points": ["实验室负责人"],
+      "supporting_quotes": ["银杉设备借用由实验室负责人审批。"]
+    },
+    {
+      "id": "M03",
+      "category": "unlabeled",
+      "department": null,
+      "question": "月桂项目验收资料归档后保存几年？",
+      "notes": "故意不提供gold；不得为本题产生任何准确率数字。"
+    }
+  ]
+}

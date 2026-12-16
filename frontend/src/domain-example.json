@@ -1,0 +1,39 @@
+{
+  "types": {
+    "供应商": {"所属公司": {"kind": "ref", "to": "公司", "required": true}},
+    "公司": {"母集团": {"kind": "ref", "to": "集团"}},
+    "集团": {"风险等级": {"kind": "text", "choices": ["低", "中", "高", "极高"], "aliases": ["风险评级"]}}
+  },
+  "objects": {
+    "海棠工业": {"type": "供应商", "aliases": ["海棠厂"], "values": {"所属公司": "青禾公司"}},
+    "青禾公司": {"type": "公司", "values": {"母集团": "云湾集团"}},
+    "云湾集团": {"type": "集团", "values": {"风险等级": "高"}}
+  },
+  "paths": {
+    "所属集团": {"start": "供应商", "steps": ["所属公司", "母集团"], "aliases": ["上级集团"]}
+  },
+  "decisions": {
+    "采购风险复核": {
+      "department": "采购部",
+      "source": {},
+      "inputs": {
+        "供应商": {"kind": "ref", "to": "供应商", "required": true},
+        "申请金额": {"kind": "number", "unit": "元"},
+        "完成比价": {"kind": "boolean"},
+        "专项豁免": {"kind": "boolean"}
+      },
+      "rules": [
+        {"name": "已获专项豁免", "priority": 20, "effect": "exempt",
+         "when": {"field": "专项豁免", "op": "eq", "value": true}},
+        {"name": "高风险采购", "priority": 10, "effect": "review",
+         "when": {"all": [
+           {"field": "供应商.所属集团.风险等级", "op": "in", "value": ["高", "极高"]},
+           {"any": [
+             {"field": "申请金额", "op": "gte", "value": "50000"},
+             {"not": {"field": "完成比价", "op": "eq", "value": true}}
+           ]}
+         ]}}
+      ]
+    }
+  }
+}

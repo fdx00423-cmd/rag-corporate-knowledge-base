@@ -1,0 +1,30 @@
+.ontology-tool { color:#203c3b; font-size:14px; line-height:1.65; overflow-wrap:anywhere; min-width:0 }
+.ontology-tool header,.ontology-tool .controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap }
+.ontology-tool header { justify-content:space-between; margin-bottom:12px }
+.ontology-tool h3,.ontology-tool h4 { margin:0; font-weight:650; color:#193e39 }
+.ontology-tool h3 { font-size:18px }
+.ontology-tool p { margin:6px 0 }
+.ontology-tool :is(small,.hint) { font-size:13px; color:#506d67 }
+.ontology-tool :is(button,input,textarea,select) { font:inherit; color:inherit; border:1px solid #bfd4ce; border-radius:7px; background:white; padding:7px 11px; max-width:100%; min-width:0; box-sizing:border-box }
+.ontology-tool button,.ontology-tool summary { cursor:pointer; font-weight:550 }
+.ontology-tool :is(button:hover:enabled,button[aria-pressed=true]) { color:#065e51; background:#e8f6ef; border-color:#70af9f }
+.ontology-tool button.primary,.ontology-tool button.primary:enabled:hover { background:#08796c; color:#fff; border-color:#08796c }
+.ontology-tool button:disabled { opacity:.55; cursor:default }
+.ontology-tool label { display:grid; gap:4px; min-width:0; font-weight:550 }
+.ontology-tool label :is(input,textarea,select) { width:100%; font-weight:400 }
+.ontology-tool textarea { resize:vertical }
+.ontology-tool .sheet,.ontology-tool .note,.ontology-tool .notice,.ontology-tool .problem { border-radius:9px; padding:13px 15px; margin:10px 0 }
+.ontology-tool .sheet { border:1px solid #d8e5e1; background:#fff }
+.ontology-tool .note { background:#edf7f3; color:#095e51 }
+.ontology-tool .notice { background:#fff5e3; color:#7d4513 }
+.ontology-tool .problem { background:#fef0ec; color:#922f20 }
+.ontology-tool .numbers { display:grid; grid-template-columns:repeat(auto-fit,minmax(102px,1fr)); gap:1px; background:#dcebe6; border:1px solid #dcebe6; border-radius:9px; overflow:hidden; margin:12px 0 }
+.ontology-tool .numbers div { background:#f3f9f6; padding:10px 14px; color:#426861; font-size:12px }
+.ontology-tool .numbers b { display:block; font-size:21px; font-weight:600; color:#096456; font-variant-numeric:tabular-nums }
+.ontology-tool .row { display:grid; gap:12px; grid-template-columns:repeat(2,minmax(0,1fr)); margin:10px 0 }
+.ontology-tool .source { white-space:pre-wrap; padding-left:12px; border-left:3px solid #77b8a8; max-height:190px; overflow:auto; color:#385b57 }
+@media(max-width:620px) {
+  .ontology-tool .row { grid-template-columns:minmax(0,1fr) }
+  .ontology-tool .sheet { padding:10px }
+  .ontology-tool .numbers { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}

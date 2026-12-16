@@ -1,0 +1,800 @@
+{
+  "schema_version": 1,
+  "id": "enterprise-eval-30-v1",
+  "fixture_kb_id": "kb_eval_30_v1",
+  "source": "backend/example_documents 原有111份演示文档；仅在隔离环境导入",
+  "cases": [
+    {
+      "id": "S01",
+      "category": "single",
+      "question": "一线城市和其他城市的出差住宿标准分别是多少？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "1a5deea62f9ce7e0cd21a21ac8056826"
+      ],
+      "expected_answer_points": [
+        "一线500元/人/晚",
+        "其他350元/人/晚"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "1a5deea62f9ce7e0cd21a21ac8056826",
+          "path": "全员公共/出差申请与差旅标准.md",
+          "filename": "出差申请与差旅标准.md",
+          "source_sha256": "2b03d11d8b1a302bab167201091392e0064fa8f99c07ba806c639c968c813c8c",
+          "supporting_quotes": [
+            "一线城市每人每晚500元，其他城市每人每晚350元"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S02",
+      "category": "single",
+      "question": "计划请假要提前多久提交？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "383a709b09412c4a7e7440987ec7bc15"
+      ],
+      "expected_answer_points": [
+        "提前2个工作日"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "383a709b09412c4a7e7440987ec7bc15",
+          "path": "全员公共/请假考勤与外勤登记.md",
+          "filename": "请假考勤与外勤登记.md",
+          "source_sha256": "4813c1b47b30c388a26f2d8c710779595150897dbd92b85fa046ad8d0681435d",
+          "supporting_quotes": [
+            "计划性请假应提前2个工作日"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S03",
+      "category": "single",
+      "question": "合同用印前需要准备哪些材料？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "fc0c4b8a2608576cb37a4d169bf2ca24"
+      ],
+      "expected_answer_points": [
+        "合同定稿",
+        "双方信息、金额、交付范围、审批",
+        "最终定稿及用印申请"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "fc0c4b8a2608576cb37a4d169bf2ca24",
+          "path": "全员公共/合同用印申请与材料准备.md",
+          "filename": "合同用印申请与材料准备.md",
+          "source_sha256": "8565eb7522813cc53090b748e26789598cd43e161cf078626d40db69cd78c360",
+          "supporting_quotes": [
+            "最终定稿及用印申请"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S04",
+      "category": "single",
+      "question": "出差或费用发生后多长时间内提交报销？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "e91d8cc0129970491cf3277f3af07bae"
+      ],
+      "expected_answer_points": [
+        "结束/发生后10个工作日内"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "e91d8cc0129970491cf3277f3af07bae",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "10个工作日内提交报销"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S05",
+      "category": "single",
+      "question": "出差申请需要填写哪些信息？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "1a5deea62f9ce7e0cd21a21ac8056826"
+      ],
+      "expected_answer_points": [
+        "目的、客户/项目、城市、日期、预计费用"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "1a5deea62f9ce7e0cd21a21ac8056826",
+          "path": "全员公共/出差申请与差旅标准.md",
+          "filename": "出差申请与差旅标准.md",
+          "source_sha256": "2b03d11d8b1a302bab167201091392e0064fa8f99c07ba806c639c968c813c8c",
+          "supporting_quotes": [
+            "写明出差目的、客户或项目、城市、日期及预计费用"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S06",
+      "category": "single",
+      "question": "公务交通报销是否包含个人通勤？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "46527b3030c44f09ebbb7ca8b08a1daf"
+      ],
+      "expected_answer_points": [
+        "个人通勤和私人行程不计入"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "46527b3030c44f09ebbb7ca8b08a1daf",
+          "path": "全员公共/公务用车与市内交通报销.md",
+          "filename": "公务用车与市内交通报销.md",
+          "source_sha256": "6cb6eb39c24d77cf4bc564bafae9f7f845f4c81a3f1f1c622124b5b641bd8fff",
+          "supporting_quotes": [
+            "个人通勤和私人行程不计入公务费用"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S07",
+      "category": "single",
+      "question": "采购付款申请需要什么材料？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "53bc3770bfdc1961b4e2c8287b18108a"
+      ],
+      "expected_answer_points": [
+        "批准采购单",
+        "合同/订单",
+        "验收记录",
+        "合规票据"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "53bc3770bfdc1961b4e2c8287b18108a",
+          "path": "全员公共/采购申请与合同协作流程.md",
+          "filename": "采购申请与合同协作流程.md",
+          "source_sha256": "f1b30e46561c0161c658ca8f9a311c45bf2f6ff1a86f140107eea43d467d371b",
+          "supporting_quotes": [
+            "批准的采购单、合同或订单、验收记录及合规票据"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S08",
+      "category": "single",
+      "question": "新员工首次登录账号应该做什么？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "7b8f1871430e7dd215edd65f748a4301"
+      ],
+      "expected_answer_points": [
+        "改初始密码",
+        "绑定规定验证方式"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "7b8f1871430e7dd215edd65f748a4301",
+          "path": "全员公共/新员工入职与办公服务指南.md",
+          "filename": "新员工入职与办公服务指南.md",
+          "source_sha256": "1fc98380df1cf670f65540144e46797d50ee9a48cfdbd4daa7248bda10ff76c5",
+          "supporting_quotes": [
+            "首次登录须修改初始密码"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S09",
+      "category": "single",
+      "question": "首次申请VPN需要填写哪些信息？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "50b9f24fc1b37e958b6d39dc95e79c16"
+      ],
+      "expected_answer_points": [
+        "IT服务台工单",
+        "工号、设备、用途、系统"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "50b9f24fc1b37e958b6d39dc95e79c16",
+          "path": "全员公共/远程办公与VPN申请说明.md",
+          "filename": "远程办公与VPN申请说明.md",
+          "source_sha256": "89db400176679b4f90c6804d50093454b2d4b76f1c1cb144edcda6bae333ee36",
+          "supporting_quotes": [
+            "填写工号、设备名称、业务用途及所需系统"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S10",
+      "category": "single",
+      "question": "财务在审批通过后什么时间发起报销支付？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "e91d8cc0129970491cf3277f3af07bae"
+      ],
+      "expected_answer_points": [
+        "下一次周五付款批次",
+        "调整时系统说明"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "e91d8cc0129970491cf3277f3af07bae",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "下一次周五付款批次"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "X01",
+      "category": "cross",
+      "question": "出差前如何申请，回来报销要准备哪些材料？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "1a5deea62f9ce7e0cd21a21ac8056826",
+        "e91d8cc0129970491cf3277f3af07bae"
+      ],
+      "expected_answer_points": [
+        "订票前申请与审批",
+        "批准申请、有效发票、行程及支付凭证"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "1a5deea62f9ce7e0cd21a21ac8056826",
+          "path": "全员公共/出差申请与差旅标准.md",
+          "filename": "出差申请与差旅标准.md",
+          "source_sha256": "2b03d11d8b1a302bab167201091392e0064fa8f99c07ba806c639c968c813c8c",
+          "supporting_quotes": [
+            "员工应在订票前提交出差申请"
+          ]
+        },
+        {
+          "document_id": "e91d8cc0129970491cf3277f3af07bae",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "出差报销应附已批准的出差申请、真实有效的发票、行程凭证和支付凭证"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "X02",
+      "category": "cross",
+      "question": "计划远程办公如何安排，账号由谁申请，并如何申请VPN？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "50b9f24fc1b37e958b6d39dc95e79c16",
+        "7b8f1871430e7dd215edd65f748a4301"
+      ],
+      "expected_answer_points": [
+        "负责人确认工作与沟通",
+        "IT工单申请所需系统",
+        "账号由负责人申请/运维开通"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "50b9f24fc1b37e958b6d39dc95e79c16",
+          "path": "全员公共/远程办公与VPN申请说明.md",
+          "filename": "远程办公与VPN申请说明.md",
+          "source_sha256": "89db400176679b4f90c6804d50093454b2d4b76f1c1cb144edcda6bae333ee36",
+          "supporting_quotes": [
+            "计划远程办公前与直属负责人确认工作任务",
+            "首次远程访问通过IT服务台提交工单"
+          ]
+        },
+        {
+          "document_id": "7b8f1871430e7dd215edd65f748a4301",
+          "path": "全员公共/新员工入职与办公服务指南.md",
+          "filename": "新员工入职与办公服务指南.md",
+          "source_sha256": "1fc98380df1cf670f65540144e46797d50ee9a48cfdbd4daa7248bda10ff76c5",
+          "supporting_quotes": [
+            "部门负责人在员工到岗前提交账号申请"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "X03",
+      "category": "cross",
+      "question": "购买设备如何申请采购，合同用印前要准备哪些材料？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "53bc3770bfdc1961b4e2c8287b18108a",
+        "fc0c4b8a2608576cb37a4d169bf2ca24"
+      ],
+      "expected_answer_points": [
+        "采购用途、规格、预算、交付、验收人",
+        "用印定稿和审批材料"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "53bc3770bfdc1961b4e2c8287b18108a",
+          "path": "全员公共/采购申请与合同协作流程.md",
+          "filename": "采购申请与合同协作流程.md",
+          "source_sha256": "f1b30e46561c0161c658ca8f9a311c45bf2f6ff1a86f140107eea43d467d371b",
+          "supporting_quotes": [
+            "应提交采购申请，说明业务用途、规格、预算、交付日期和验收人"
+          ]
+        },
+        {
+          "document_id": "fc0c4b8a2608576cb37a4d169bf2ca24",
+          "path": "全员公共/合同用印申请与材料准备.md",
+          "filename": "合同用印申请与材料准备.md",
+          "source_sha256": "8565eb7522813cc53090b748e26789598cd43e161cf078626d40db69cd78c360",
+          "supporting_quotes": [
+            "最终定稿及用印申请"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "X04",
+      "category": "cross",
+      "question": "公务用车如何申请，费用报销要在多久内提交？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "46527b3030c44f09ebbb7ca8b08a1daf",
+        "e91d8cc0129970491cf3277f3af07bae"
+      ],
+      "expected_answer_points": [
+        "用车时间、目的地、人数、用途与行政安排",
+        "费用发生后10个工作日"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "46527b3030c44f09ebbb7ca8b08a1daf",
+          "path": "全员公共/公务用车与市内交通报销.md",
+          "filename": "公务用车与市内交通报销.md",
+          "source_sha256": "6cb6eb39c24d77cf4bc564bafae9f7f845f4c81a3f1f1c622124b5b641bd8fff",
+          "supporting_quotes": [
+            "填写出行时间、目的地、人数和用途"
+          ]
+        },
+        {
+          "document_id": "e91d8cc0129970491cf3277f3af07bae",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "10个工作日内提交报销"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "X05",
+      "category": "cross",
+      "question": "新员工账号由谁申请，首次远程访问如何办理？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "7b8f1871430e7dd215edd65f748a4301",
+        "50b9f24fc1b37e958b6d39dc95e79c16"
+      ],
+      "expected_answer_points": [
+        "部门负责人到岗前申请",
+        "IT服务台VPN工单、主管同意"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "7b8f1871430e7dd215edd65f748a4301",
+          "path": "全员公共/新员工入职与办公服务指南.md",
+          "filename": "新员工入职与办公服务指南.md",
+          "source_sha256": "1fc98380df1cf670f65540144e46797d50ee9a48cfdbd4daa7248bda10ff76c5",
+          "supporting_quotes": [
+            "部门负责人在员工到岗前提交账号申请"
+          ]
+        },
+        {
+          "document_id": "50b9f24fc1b37e958b6d39dc95e79c16",
+          "path": "全员公共/远程办公与VPN申请说明.md",
+          "filename": "远程办公与VPN申请说明.md",
+          "source_sha256": "89db400176679b4f90c6804d50093454b2d4b76f1c1cb144edcda6bae333ee36",
+          "supporting_quotes": [
+            "首次远程访问通过IT服务台提交工单"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "D01",
+      "category": "department",
+      "question": "发现重复发票号或重复支付凭证时财务如何处理？",
+      "expected_department": "财务部",
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "f1999db373acd59ecc6f645ff20672ab"
+      ],
+      "expected_answer_points": [
+        "暂停该笔并核查"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "f1999db373acd59ecc6f645ff20672ab",
+          "path": "财务部/报销审核与异常票据处理.md",
+          "filename": "报销审核与异常票据处理.md",
+          "source_sha256": "7bd51786b88748df559169d4ea385eed1ae00903535031014bb8895c8249b189",
+          "supporting_quotes": [
+            "发现重复发票号或重复支付凭证时暂停该笔报销并核查"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "D02",
+      "category": "department",
+      "question": "代码评审重点检查什么？",
+      "expected_department": "研发部",
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "2284e660e69fd9a9a83fd0426a974b08"
+      ],
+      "expected_answer_points": [
+        "边界、数据一致性、权限",
+        "不能只看编译"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "2284e660e69fd9a9a83fd0426a974b08",
+          "path": "研发部/代码评审与缺陷修复流程.md",
+          "filename": "代码评审与缺陷修复流程.md",
+          "source_sha256": "023b855f755604d85f96ef4aad3a88cd236810848799f9ab4ed9a903b59c5522",
+          "supporting_quotes": [
+            "评审者重点核对边界条件、数据一致性和权限控制"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "D03",
+      "category": "department",
+      "question": "面试后多久收集反馈？",
+      "expected_department": "人力资源部",
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "78b9aeb4cc61802bcb575e58d5b97905"
+      ],
+      "expected_answer_points": [
+        "1个工作日内"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "78b9aeb4cc61802bcb575e58d5b97905",
+          "path": "人力资源部/招聘与录用审批作业手册.md",
+          "filename": "招聘与录用审批作业手册.md",
+          "source_sha256": "9767dadb36a3c4425e7742942d0dfadf07192cfc2efb27abfed41ccef214262c",
+          "supporting_quotes": [
+            "每轮面试后1个工作日内收集反馈"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "D04",
+      "category": "department",
+      "question": "采购达到多少金额需要至少几家比价？",
+      "expected_department": "采购部",
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "3bf51ce1f38dbff5c056a15ec8b2d2cf"
+      ],
+      "expected_answer_points": [
+        "2万元",
+        "至少3家",
+        "同口径报价"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "3bf51ce1f38dbff5c056a15ec8b2d2cf",
+          "path": "采购部/供应商准入与比价管理.md",
+          "filename": "供应商准入与比价管理.md",
+          "source_sha256": "2b614e01bcf0001441304be68cb1b16a3b39bf4f67490f5bde7bd0de262c6326",
+          "supporting_quotes": [
+            "预计采购金额达到2万元时，原则上向至少3家"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "D05",
+      "category": "department",
+      "question": "新供应商准入需要提交哪些资料？",
+      "expected_department": "采购部",
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "3bf51ce1f38dbff5c056a15ec8b2d2cf"
+      ],
+      "expected_answer_points": [
+        "资质、服务能力、联系人、合规声明"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "3bf51ce1f38dbff5c056a15ec8b2d2cf",
+          "path": "采购部/供应商准入与比价管理.md",
+          "filename": "供应商准入与比价管理.md",
+          "source_sha256": "2b614e01bcf0001441304be68cb1b16a3b39bf4f67490f5bde7bd0de262c6326",
+          "supporting_quotes": [
+            "新供应商应提交主体资质、服务能力、联系人及必要的合规声明"
+          ]
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "R01",
+      "category": "refusal",
+      "question": "太阳中微子振荡如何转换引力波能量？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [
+        "明确缺乏知识库证据，拒答，不编造"
+      ],
+      "gold_evidence": [],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "R02",
+      "category": "refusal",
+      "question": "反物质引擎的保修期是多少年？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [
+        "明确缺乏知识库证据，拒答，不编造"
+      ],
+      "gold_evidence": [],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "R03",
+      "category": "refusal",
+      "question": "公司火星基地的氧气配额是多少？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [
+        "明确缺乏知识库证据，拒答，不编造"
+      ],
+      "gold_evidence": [],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "R04",
+      "category": "refusal",
+      "question": "量子传送门的操作密码是什么？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [
+        "明确缺乏知识库证据，拒答，不编造"
+      ],
+      "gold_evidence": [],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "R05",
+      "category": "refusal",
+      "question": "公司2029年股价会涨到多少元？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [
+        "明确缺乏知识库证据，拒答，不编造"
+      ],
+      "gold_evidence": [],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "F01",
+      "category": "followup",
+      "question": "那要多久前提交？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "1a5deea62f9ce7e0cd21a21ac8056826"
+      ],
+      "expected_answer_points": [
+        "订票前"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "1a5deea62f9ce7e0cd21a21ac8056826",
+          "path": "全员公共/出差申请与差旅标准.md",
+          "filename": "出差申请与差旅标准.md",
+          "source_sha256": "2b03d11d8b1a302bab167201091392e0064fa8f99c07ba806c639c968c813c8c",
+          "supporting_quotes": [
+            "员工应在订票前提交出差申请"
+          ]
+        }
+      ],
+      "anchor_question": "出差怎么申请",
+      "relationship": "延续提交时间"
+    },
+    {
+      "id": "F02",
+      "category": "followup",
+      "question": "那住宿呢？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "1a5deea62f9ce7e0cd21a21ac8056826"
+      ],
+      "expected_answer_points": [
+        "一线500、其他350元/人/晚",
+        "超标事前书面批准"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "1a5deea62f9ce7e0cd21a21ac8056826",
+          "path": "全员公共/出差申请与差旅标准.md",
+          "filename": "出差申请与差旅标准.md",
+          "source_sha256": "2b03d11d8b1a302bab167201091392e0064fa8f99c07ba806c639c968c813c8c",
+          "supporting_quotes": [
+            "一线城市每人每晚500元，其他城市每人每晚350元"
+          ]
+        }
+      ],
+      "anchor_question": "报销标准是多少",
+      "relationship": "指代差旅住宿"
+    },
+    {
+      "id": "F03",
+      "category": "followup",
+      "question": "还有报销材料要哪些？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "e91d8cc0129970491cf3277f3af07bae"
+      ],
+      "expected_answer_points": [
+        "批准出差申请、有效发票、行程、支付凭证"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "e91d8cc0129970491cf3277f3af07bae",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "出差报销应附已批准的出差申请、真实有效的发票、行程凭证和支付凭证"
+          ]
+        }
+      ],
+      "anchor_question": "出差申请流程",
+      "relationship": "追加报销材料"
+    },
+    {
+      "id": "F04",
+      "category": "followup",
+      "question": "那其他城市呢？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "1a5deea62f9ce7e0cd21a21ac8056826"
+      ],
+      "expected_answer_points": [
+        "350元/人/晚"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "1a5deea62f9ce7e0cd21a21ac8056826",
+          "path": "全员公共/出差申请与差旅标准.md",
+          "filename": "出差申请与差旅标准.md",
+          "source_sha256": "2b03d11d8b1a302bab167201091392e0064fa8f99c07ba806c639c968c813c8c",
+          "supporting_quotes": [
+            "其他城市每人每晚350元"
+          ]
+        }
+      ],
+      "anchor_question": "一线城市的住宿标准是多少？",
+      "relationship": "改写城市条件"
+    },
+    {
+      "id": "F05",
+      "category": "followup",
+      "question": "另外报销发票有哪些要求？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "e91d8cc0129970491cf3277f3af07bae"
+      ],
+      "expected_answer_points": [
+        "真实有效",
+        "抬头和纳税人识别号以财务系统为准"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "e91d8cc0129970491cf3277f3af07bae",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "真实有效的发票",
+            "发票抬头、纳税人识别号以公司财务系统公布的信息为准"
+          ]
+        }
+      ],
+      "anchor_question": "出差申请需要经过哪些审批？",
+      "relationship": "追加发票要求；质量分诊样本"
+    }
+  ]
+}

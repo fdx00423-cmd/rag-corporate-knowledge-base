@@ -1,0 +1,42 @@
+*.sh text eol=lf
+*.Dockerfile text eol=lf
+*.yml text eol=lf
+deploy/runtime-excludes.txt text eol=lf
+eval/eval_cases.json text eol=lf
+# Preserve raw stream bytes used by the experiment SHA-256 checks.
+eval/baselines/deep-optimization-*/sse/*.sse -text
+eval/cases/*.json text eol=lf
+backend/example_documents/虚构演示数据/*.md text eol=lf
+eval/baselines/hard-v1-*/sse/*.sse -text
+eval/cases/*.md text eol=lf
+eval/baselines/hard-v1-*/dataset.json text eol=lf
+eval/baselines/hard-v1-*/preregistered_rules.md text eol=lf
+docs/hard-eval-decision-v2.md text eol=lf
+eval/baselines/decision-v2-*/sse/*.sse -text
+eval/baselines/decision-v2-*/dataset.json text eol=lf
+eval/baselines/decision-v2-*/preregistered_rules.md text eol=lf
+eval/baselines/decision-v2-*/results.json -text
+eval/baselines/decision-v2-*/decision_metrics.json -text
+docs/subject-binding-decision.md text eol=lf
+eval/baselines/subject-binding-*/sse/*.sse -text
+eval/baselines/subject-binding-*/dataset.json text eol=lf
+eval/baselines/subject-binding-*/preregistered_rules.md text eol=lf
+eval/baselines/subject-binding-*/results.json -text
+docs/temporal-applicability-decision.md text eol=lf
+eval/baselines/temporal-*/**/*.sse -text
+eval/baselines/temporal-*/**/results.json -text
+eval/baselines/temporal-*/**/dataset.json -text
+eval/baselines/temporal-*/**/preregistered_rules.md -text
+eval/baselines/he001-cd2dea2-reference/**/*.sse -text
+eval/baselines/he001-cd2dea2-reference/**/results.json -text
+eval/baselines/field-*/**/*.sse -text
+eval/baselines/field-*/**/results.json -text
+eval/baselines/field-*/**/preregistered_rules.md -text
+# Preserve every byte covered by the rollout artifact SHA-256 manifest.
+eval/baselines/field-rollout-*/** -text -whitespace
+eval/baselines/field-tiebreak-*/** -text -whitespace
+eval/baselines/field-merge-v2*/** -text -whitespace
+eval/baselines/perf-cache-and-parse-*/** -text -whitespace
+# Business evidence and mini fixtures are hashed as raw bytes, including SSE CRLF.
+eval/baselines/business-harness-*/** -text -whitespace
+eval/fixtures/business-mini/** -text

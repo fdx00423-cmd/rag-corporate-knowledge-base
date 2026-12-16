@@ -1,0 +1,557 @@
+[
+  {
+    "path": "全员公共/出差申请与差旅标准.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "全员公共/费用报销与票据要求.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "全员公共/请假考勤与外勤登记.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "全员公共/新员工入职与办公服务指南.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "全员公共/信息安全与账号使用规范.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "全员公共/采购申请与合同协作流程.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "人力资源部/招聘与录用审批作业手册.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "人力资源部/转岗离职与权限交接清单.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "财务部/报销审核与异常票据处理.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "财务部/月末结账与应收账款核对.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "行政部/办公资产盘点与维修作业.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "行政部/访客接待与会议服务作业.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "研发部/需求评审与研发交付规范.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "研发部/代码评审与缺陷修复流程.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "运维部/系统发布与回滚操作规程.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "运维部/故障响应与账号权限工单.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "销售部/客户商机与报价审批手册.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "销售部/客户拜访与回款跟进规范.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "采购部/供应商准入与比价管理.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "采购部/采购订单与到货异常处理.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "客户服务部/客户工单分级与升级流程.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  },
+  {
+    "path": "客户服务部/投诉处理与知识沉淀规范.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  },
+  {
+    "path": "仅管理员/权限审查与敏感资料治理.md",
+    "classification": "restricted",
+    "department": null
+  },
+  {
+    "path": "全员公共/会议室预约与访客申请.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "全员公共/办公用品申领与快递服务.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "全员公共/远程办公与VPN申请说明.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "全员公共/培训报名与学习记录指南.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "全员公共/合同用印申请与材料准备.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "全员公共/公务用车与市内交通报销.md",
+    "classification": "shared",
+    "department": null
+  },
+  {
+    "path": "人力资源部/试用期目标沟通与评估作业.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "人力资源部/内部培训组织与讲师管理.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "人力资源部/员工证明与人事档案办理.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "财务部/借款与备用金核销流程.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "财务部/采购付款与银行账户核验.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "财务部/预算执行与费用分摊规范.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "行政部/办公耗材库存与领用作业.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "行政部/合同印章保管与用印复核.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "行政部/办公设施巡检与疏散演练组织.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "研发部/接口设计与跨团队联调规范.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "研发部/测试提测与验收缺陷闭环.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "研发部/技术文档维护与依赖升级.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "运维部/备份巡检与恢复验证作业.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "运维部/监控告警分级与值班交接.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "运维部/系统账号开通与权限回收检查.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "销售部/销售合同评审与订单移交.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "销售部/投标资质与方案资料管理.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "销售部/渠道合作与价格授权管理.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "采购部/紧急采购与单一来源说明.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "采购部/供应商季度绩效与整改跟踪.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "采购部/采购退换货与索赔作业.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "客户服务部/服务级别确认与响应时限管理.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  },
+  {
+    "path": "客户服务部/客户回访与满意度跟进.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  },
+  {
+    "path": "客户服务部/常见问题知识审核与发布.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  },
+  {
+    "path": "仅管理员/账号生命周期与季度权限抽查.md",
+    "classification": "restricted",
+    "department": null
+  },
+  {
+    "path": "仅管理员/知识库文档发布审核与定期复审.md",
+    "classification": "restricted",
+    "department": null
+  },
+  {
+    "path": "人力资源部/年度人力编制与用工计划.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "人力资源部/员工考勤异常月度核对.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "人力资源部/岗位说明书编制与版本维护.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "人力资源部/绩效周期校准与申诉记录.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "人力资源部/员工福利资格与名单复核.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "人力资源部/员工沟通事项受理与跟进.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "人力资源部/人力资源月报编制与口径校验.md",
+    "classification": "shared",
+    "department": "人力资源部"
+  },
+  {
+    "path": "财务部/银行存款对账与未达账项处理.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "财务部/销项发票申请与红冲复核.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "财务部/固定资产入账与折旧复核.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "财务部/客户预收款认领与冲销.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "财务部/费用预提与次期冲回.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "财务部/资金预测与收支差异跟踪.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "财务部/低值易耗品财务核算与盘亏复核.md",
+    "classification": "shared",
+    "department": "财务部"
+  },
+  {
+    "path": "行政部/办公区域座位调整与启用.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "行政部/物业服务报修与验收.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "行政部/公车预约调度与车辆交接.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "行政部/办公门禁卡发放与遗失受理.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "行政部/办公场地搬迁协调与清点.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "行政部/保洁巡查与服务整改.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "行政部/纸质档案借阅与回收登记.md",
+    "classification": "shared",
+    "department": "行政部"
+  },
+  {
+    "path": "研发部/技术方案评审与决议记录.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "研发部/数据字段变更与兼容验证.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "研发部/研发测试数据申请与清理.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "研发部/版本变更说明与用户影响核验.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "研发部/性能基线与容量验证.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "研发部/第三方组件许可与交付清单.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "研发部/跨版本功能停用与迁移确认.md",
+    "classification": "shared",
+    "department": "研发部"
+  },
+  {
+    "path": "运维部/容量巡检与资源扩容申请.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "运维部/证书到期台账与续期确认.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "运维部/运维日志留存与调阅登记.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "运维部/作业调度异常与补跑验收.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "运维部/监控采集缺口与恢复核对.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "运维部/配置项台账与实际状态核对.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "运维部/故障复盘与整改验收.md",
+    "classification": "shared",
+    "department": "运维部"
+  },
+  {
+    "path": "销售部/客户线索登记与重复分配处理.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "销售部/产品试用申请与到期回访.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "销售部/续约机会识别与商务交接.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "销售部/商机评审与失单复盘.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "销售部/销售预测填报与偏差说明.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "销售部/客户商务承诺登记与确认.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "销售部/销售样品借用与回收.md",
+    "classification": "shared",
+    "department": "销售部"
+  },
+  {
+    "path": "采购部/采购需求受理与规格澄清.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "采购部/供应商交期跟催与延期处理.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "采购部/送样验证与采购放行.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "采购部/采购合同交付条款核验.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "采购部/收货验收凭证与对账交接.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "采购部/供应商变更通知与影响复核.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "采购部/框架协议余额与到期提醒.md",
+    "classification": "shared",
+    "department": "采购部"
+  },
+  {
+    "path": "客户服务部/新客户服务交接与联系人核对.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  },
+  {
+    "path": "客户服务部/产品使用咨询与指引复用.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  },
+  {
+    "path": "客户服务部/重复客户工单合并与通知.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  },
+  {
+    "path": "客户服务部/客户服务承诺回查与交付验证.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  },
+  {
+    "path": "客户服务部/客户现场问题与远程协查记录.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  },
+  {
+    "path": "客户服务部/服务暂停与恢复沟通.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  },
+  {
+    "path": "客户服务部/客户月度服务报告复核.md",
+    "classification": "shared",
+    "department": "客户服务部"
+  }
+]

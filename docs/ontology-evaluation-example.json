@@ -1,0 +1,41 @@
+{
+  "name": "采购风险回归（虚构样本）",
+  "view": "admin",
+  "cases": [
+    {
+      "id": "P01",
+      "text": "上级集团 海棠厂",
+      "expected": {"status": "answered", "answers": ["云湾集团"], "documents": []}
+    },
+    {
+      "id": "P02",
+      "text": "海棠工业的风险等级是多少？",
+      "expected": {"status": "answered", "answers": ["高"]}
+    },
+    {
+      "id": "P03",
+      "text": "采购风险复核",
+      "inputs": {"供应商": "海棠工业", "申请金额": "50000", "完成比价": true, "专项豁免": false},
+      "expected": {"status": "review"}
+    },
+    {
+      "id": "P04",
+      "text": "采购风险复核，供应商=海棠厂，申请金额=49999.9999元，完成比价=是，专项豁免=否",
+      "expected": {"status": "unmatched"}
+    },
+    {
+      "id": "P05",
+      "text": "采购风险复核，供应商=海棠厂，申请金额=50000元，专项豁免=是",
+      "expected": {"status": "exempt"}
+    },
+    {
+      "id": "P06",
+      "text": "采购风险复核，供应商=海棠厂，申请金额=50000元，完成比价=是",
+      "expected": {"status": "unknown"}
+    },
+    {
+      "id": "P07",
+      "text": "海棠工业 → 所属公司 → 母集团 → 风险评级"
+    }
+  ]
+}

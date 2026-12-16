@@ -1,0 +1,50 @@
+# Configuration for Flow pipeline 1410134 in the Beijing RAG organization.
+# The repository is public; HTTPS reads do not need a Gitee access token.
+sources:
+  rag:
+    type: git
+    name: Gitee-main
+    endpoint: https://gitee.com/Feng-Xu-u/rag-corporate-knowledge-base.git
+    branch: main
+    branchesFilter: ^main$
+    certificate:
+      type: sshKey
+    triggerEvents:
+      - push
+stages:
+  deploy:
+    name: 发布生产环境
+    jobs:
+      production:
+        name: 更新 Docker 服务并验证健康状态
+        component: VMDeploy
+        with:
+          downloadArtifact: false
+          useEncode: false
+          machineGroup: wAU4zjX05rnsTSP1
+          executeUser: root
+          run: |
+            set -eu
+            export KB_DEPLOY_DIR=/opt/enterprise-kb
+            cd "$KB_DEPLOY_DIR"
+            if ! command -v git >/dev/null 2>&1 || ! command -v rsync >/dev/null 2>&1; then
+              apt-get update
+              DEBIAN_FRONTEND=noninteractive apt-get install -y git rsync
+            fi
+            command -v flock >/dev/null
+            exec 8>"${KB_DEPLOY_DIR}.flow-pull.lock"
+            flock -w 3600 8
+            run_dir=$(mktemp -d /tmp/enterprise-kb-flow.XXXXXX)
+            cleanup() {
+              case "$run_dir" in /tmp/enterprise-kb-flow.*) rm -rf -- "$run_dir" ;; esac
+            }
+            trap cleanup EXIT
+            git clone --depth 1 --single-branch --branch main \
+              https://gitee.com/Feng-Xu-u/rag-corporate-knowledge-base.git "$run_dir/source"
+            revision=$(git -C "$run_dir/source" rev-parse HEAD)
+            printf 'Deploying main commit: %s\n' "$revision"
+            sh deploy/backup.sh
+            sh "$run_dir/source/deploy/deploy-flow.sh" "$run_dir/source"
+            mkdir -p work
+            printf '%s\n' "$revision" > work/deployed-commit
+            printf 'Published commit: %s\n' "$revision"

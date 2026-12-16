@@ -1,0 +1,17 @@
+services:
+  backend:
+    environment:
+      KB_PUBLIC_WEB_ORIGIN: ${KB_PUBLIC_WEB_ORIGIN:-https://kb.example.com}
+  environment-telemetry-tls:
+    image: ${KB_ENV_TLS_NGINX_IMAGE:-nginx:stable-alpine}
+    restart: unless-stopped
+    ports:
+      - "${KB_ENV_TLS_BIND:-0.0.0.0}:443:443"
+    volumes:
+      - ${KB_ENV_TLS_CONFIG:-./deploy/environment-telemetry-tls.conf}:/etc/nginx/conf.d/default.conf:ro
+      - /etc/kb-environment-tls:/etc/nginx/device-tls:ro
+    healthcheck:
+      test: ["CMD", "nginx", "-t"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

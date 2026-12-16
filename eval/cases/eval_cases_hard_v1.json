@@ -1,0 +1,1130 @@
+{
+  "schema_version": 3,
+  "id": "enterprise-eval-hard-v1",
+  "fixture_kb_id": "kb_eval_hard_v1",
+  "evaluation_date": "2026-12-02",
+  "metrics_version": "hard-v1-quote-passages",
+  "source": "原111份虚构演示文档及两份显式标注虚构演示数据的合成长制度；无真实企业资料。",
+  "additional_documents": [
+    {
+      "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2024.md",
+      "source_sha256": "672a30aaeae6cdedd9cf29e073a0d7e2f72c8d91f25244788e31da2ae8414322",
+      "classification": "shared",
+      "department": null
+    },
+    {
+      "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2026.md",
+      "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+      "classification": "shared",
+      "department": null
+    }
+  ],
+  "cases": [
+    {
+      "id": "L01",
+      "category": "long_document",
+      "question": "在2026版虚构演示《星澜归档演练制度》中，青枫交接登记申请由谁先核对？校验记录要列出什么？封存材料保存多久？销毁要谁共同签字？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a27c5cfcb664f1ff0f1289855f30b5ce"
+      ],
+      "expected_answer_points": [
+        "青枫交接的登记申请须由演练协调员先核对归档对象和责任人。",
+        "青枫交接的校验记录须同时列出清单校验值和复核人签名。",
+        "青枫交接的封存材料须保存37个自然日。",
+        "青枫交接的销毁操作须经资料责任人及演练监督员共同签字后执行。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2026.md",
+          "filename": "虚构演示数据-星澜归档演练制度-2026.md",
+          "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+          "supporting_quotes": [
+            "青枫交接的登记申请须由演练协调员先核对归档对象和责任人。",
+            "青枫交接的校验记录须同时列出清单校验值和复核人签名。",
+            "青枫交接的封存材料须保存37个自然日。",
+            "青枫交接的销毁操作须经资料责任人及演练监督员共同签字后执行。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "L02",
+      "category": "long_document",
+      "question": "在2026版虚构演示《星澜归档演练制度》中，霜桥复核登记申请由谁先核对？校验记录要列出什么？封存材料保存多久？销毁要谁共同签字？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a27c5cfcb664f1ff0f1289855f30b5ce"
+      ],
+      "expected_answer_points": [
+        "霜桥复核的登记申请须由演练协调员先核对归档对象和责任人。",
+        "霜桥复核的校验记录须同时列出清单校验值和复核人签名。",
+        "霜桥复核的封存材料须保存43个自然日。",
+        "霜桥复核的销毁操作须经资料责任人及演练监督员共同签字后执行。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2026.md",
+          "filename": "虚构演示数据-星澜归档演练制度-2026.md",
+          "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+          "supporting_quotes": [
+            "霜桥复核的登记申请须由演练协调员先核对归档对象和责任人。",
+            "霜桥复核的校验记录须同时列出清单校验值和复核人签名。",
+            "霜桥复核的封存材料须保存43个自然日。",
+            "霜桥复核的销毁操作须经资料责任人及演练监督员共同签字后执行。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "L03",
+      "category": "long_document",
+      "question": "在2026版虚构演示《星澜归档演练制度》中，星港封存登记申请由谁先核对？校验记录要列出什么？封存材料保存多久？销毁要谁共同签字？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a27c5cfcb664f1ff0f1289855f30b5ce"
+      ],
+      "expected_answer_points": [
+        "星港封存的登记申请须由演练协调员先核对归档对象和责任人。",
+        "星港封存的校验记录须同时列出清单校验值和复核人签名。",
+        "星港封存的封存材料须保存49个自然日。",
+        "星港封存的销毁操作须经资料责任人及演练监督员共同签字后执行。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2026.md",
+          "filename": "虚构演示数据-星澜归档演练制度-2026.md",
+          "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+          "supporting_quotes": [
+            "星港封存的登记申请须由演练协调员先核对归档对象和责任人。",
+            "星港封存的校验记录须同时列出清单校验值和复核人签名。",
+            "星港封存的封存材料须保存49个自然日。",
+            "星港封存的销毁操作须经资料责任人及演练监督员共同签字后执行。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "L04",
+      "category": "long_document",
+      "question": "在2026版虚构演示《星澜归档演练制度》中，云汀恢复登记申请由谁先核对？校验记录要列出什么？封存材料保存多久？销毁要谁共同签字？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a27c5cfcb664f1ff0f1289855f30b5ce"
+      ],
+      "expected_answer_points": [
+        "云汀恢复的登记申请须由演练协调员先核对归档对象和责任人。",
+        "云汀恢复的校验记录须同时列出清单校验值和复核人签名。",
+        "云汀恢复的封存材料须保存55个自然日。",
+        "云汀恢复的销毁操作须经资料责任人及演练监督员共同签字后执行。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2026.md",
+          "filename": "虚构演示数据-星澜归档演练制度-2026.md",
+          "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+          "supporting_quotes": [
+            "云汀恢复的登记申请须由演练协调员先核对归档对象和责任人。",
+            "云汀恢复的校验记录须同时列出清单校验值和复核人签名。",
+            "云汀恢复的封存材料须保存55个自然日。",
+            "云汀恢复的销毁操作须经资料责任人及演练监督员共同签字后执行。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "L05",
+      "category": "long_document",
+      "question": "在2026版虚构演示《星澜归档演练制度》中，岚谷验收登记申请由谁先核对？校验记录要列出什么？封存材料保存多久？销毁要谁共同签字？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a27c5cfcb664f1ff0f1289855f30b5ce"
+      ],
+      "expected_answer_points": [
+        "岚谷验收的登记申请须由演练协调员先核对归档对象和责任人。",
+        "岚谷验收的校验记录须同时列出清单校验值和复核人签名。",
+        "岚谷验收的封存材料须保存61个自然日。",
+        "岚谷验收的销毁操作须经资料责任人及演练监督员共同签字后执行。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2026.md",
+          "filename": "虚构演示数据-星澜归档演练制度-2026.md",
+          "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+          "supporting_quotes": [
+            "岚谷验收的登记申请须由演练协调员先核对归档对象和责任人。",
+            "岚谷验收的校验记录须同时列出清单校验值和复核人签名。",
+            "岚谷验收的封存材料须保存61个自然日。",
+            "岚谷验收的销毁操作须经资料责任人及演练监督员共同签字后执行。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "H01",
+      "category": "multi_hop",
+      "question": "出差预订之前谁批准预算？其他城市住宿每晚标准是多少？回来之后多少个工作日内交报销？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "0bc93a09bc65c6dc8ddd8a409b427bd2",
+        "5a64421827115e8978b826d501dcd566"
+      ],
+      "expected_answer_points": [
+        "部门负责人批准预算后才能预订。",
+        "其他城市每人每晚350元",
+        "员工应在出差结束或费用发生后10个工作日内提交报销。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "0bc93a09bc65c6dc8ddd8a409b427bd2",
+          "path": "全员公共/出差申请与差旅标准.md",
+          "filename": "出差申请与差旅标准.md",
+          "source_sha256": "2b03d11d8b1a302bab167201091392e0064fa8f99c07ba806c639c968c813c8c",
+          "supporting_quotes": [
+            "部门负责人批准预算后才能预订。",
+            "其他城市每人每晚350元"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "5a64421827115e8978b826d501dcd566",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "员工应在出差结束或费用发生后10个工作日内提交报销。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "H02",
+      "category": "multi_hop",
+      "question": "新同事到岗前谁提交账号申请？首次远程访问工单填哪些内容？遇到账号被盗应保留什么线索？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "d0dc9ebda60e60e8384a92e8520f7e27",
+        "9307d0fbb600b4abbd61440fc99ea1ea",
+        "9fdf428ba5e34d97732e21bf7e691a5f"
+      ],
+      "expected_answer_points": [
+        "部门负责人在员工到岗前提交账号申请，说明岗位、系统和最小所需权限。",
+        "首次远程访问通过IT服务台提交工单，填写工号、设备名称、业务用途及所需系统。",
+        "发现账号被盗、设备丢失、误发文件或疑似数据泄露时，应立即联系运维部并保留发生时间及线索。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "d0dc9ebda60e60e8384a92e8520f7e27",
+          "path": "全员公共/新员工入职与办公服务指南.md",
+          "filename": "新员工入职与办公服务指南.md",
+          "source_sha256": "1fc98380df1cf670f65540144e46797d50ee9a48cfdbd4daa7248bda10ff76c5",
+          "supporting_quotes": [
+            "部门负责人在员工到岗前提交账号申请，说明岗位、系统和最小所需权限。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "9307d0fbb600b4abbd61440fc99ea1ea",
+          "path": "全员公共/远程办公与VPN申请说明.md",
+          "filename": "远程办公与VPN申请说明.md",
+          "source_sha256": "89db400176679b4f90c6804d50093454b2d4b76f1c1cb144edcda6bae333ee36",
+          "supporting_quotes": [
+            "首次远程访问通过IT服务台提交工单，填写工号、设备名称、业务用途及所需系统。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "9fdf428ba5e34d97732e21bf7e691a5f",
+          "path": "全员公共/信息安全与账号使用规范.md",
+          "filename": "信息安全与账号使用规范.md",
+          "source_sha256": "f0b4c24847087a904c37d7bbd789540c6c6953a55ff29100d90ac66e1d41455c",
+          "supporting_quotes": [
+            "发现账号被盗、设备丢失、误发文件或疑似数据泄露时，应立即联系运维部并保留发生时间及线索。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "H03",
+      "category": "multi_hop",
+      "question": "采购谁组织询价？合同用印提交什么定稿和申请？报销审批通过后在哪个付款批次支付？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "da75337dabe815c12b292b45bc594c58",
+        "c358df9a2f8509d920ac13e8f1361461",
+        "5a64421827115e8978b826d501dcd566"
+      ],
+      "expected_answer_points": [
+        "部门负责人确认预算，采购部组织询价；未经审批不得先下单后补流程。",
+        "业务经办人确认合同文本、主体信息、金额、交付范围和审批结果，提交最终定稿及用印申请。",
+        "审批通过后，财务在下一次周五付款批次发起支付；"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "da75337dabe815c12b292b45bc594c58",
+          "path": "全员公共/采购申请与合同协作流程.md",
+          "filename": "采购申请与合同协作流程.md",
+          "source_sha256": "f1b30e46561c0161c658ca8f9a311c45bf2f6ff1a86f140107eea43d467d371b",
+          "supporting_quotes": [
+            "部门负责人确认预算，采购部组织询价；未经审批不得先下单后补流程。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "c358df9a2f8509d920ac13e8f1361461",
+          "path": "全员公共/合同用印申请与材料准备.md",
+          "filename": "合同用印申请与材料准备.md",
+          "source_sha256": "8565eb7522813cc53090b748e26789598cd43e161cf078626d40db69cd78c360",
+          "supporting_quotes": [
+            "业务经办人确认合同文本、主体信息、金额、交付范围和审批结果，提交最终定稿及用印申请。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "5a64421827115e8978b826d501dcd566",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "审批通过后，财务在下一次周五付款批次发起支付；"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "H04",
+      "category": "multi_hop",
+      "question": "计划请假须提前几个工作日发起？请假交接包括哪些事项？转岗时系统和文档权限怎样处理？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "7d198ce489cb2265e511bfd4bd68480c",
+        "d0dc9ebda60e60e8384a92e8520f7e27"
+      ],
+      "expected_answer_points": [
+        "计划性请假应提前2个工作日在考勤系统发起，",
+        "交接项目节点、待审批事项及客户跟进。",
+        "离职或转岗须重新核定系统及文档权限。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "7d198ce489cb2265e511bfd4bd68480c",
+          "path": "全员公共/请假考勤与外勤登记.md",
+          "filename": "请假考勤与外勤登记.md",
+          "source_sha256": "4813c1b47b30c388a26f2d8c710779595150897dbd92b85fa046ad8d0681435d",
+          "supporting_quotes": [
+            "计划性请假应提前2个工作日在考勤系统发起，",
+            "交接项目节点、待审批事项及客户跟进。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "d0dc9ebda60e60e8384a92e8520f7e27",
+          "path": "全员公共/新员工入职与办公服务指南.md",
+          "filename": "新员工入职与办公服务指南.md",
+          "source_sha256": "1fc98380df1cf670f65540144e46797d50ee9a48cfdbd4daa7248bda10ff76c5",
+          "supporting_quotes": [
+            "离职或转岗须重新核定系统及文档权限。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "H05",
+      "category": "multi_hop",
+      "question": "研发修复怎么证明原问题不再复现？账号密码能否写入知识库？远程办公前怎样约定工作和交付？",
+      "expected_department": "研发部",
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a5c5c314d96922b0c05431630c0e6e7e",
+        "9fdf428ba5e34d97732e21bf7e691a5f",
+        "9307d0fbb600b4abbd61440fc99ea1ea"
+      ],
+      "expected_answer_points": [
+        "修复需包含可复现原问题的回归验证，并检查相邻功能。",
+        "密码、密钥和客户个人信息禁止写入知识库提问或上传文档。",
+        "计划远程办公前与直属负责人确认工作任务、联系方式、交付时间和沟通安排。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a5c5c314d96922b0c05431630c0e6e7e",
+          "path": "研发部/代码评审与缺陷修复流程.md",
+          "filename": "代码评审与缺陷修复流程.md",
+          "source_sha256": "023b855f755604d85f96ef4aad3a88cd236810848799f9ab4ed9a903b59c5522",
+          "supporting_quotes": [
+            "修复需包含可复现原问题的回归验证，并检查相邻功能。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "9fdf428ba5e34d97732e21bf7e691a5f",
+          "path": "全员公共/信息安全与账号使用规范.md",
+          "filename": "信息安全与账号使用规范.md",
+          "source_sha256": "f0b4c24847087a904c37d7bbd789540c6c6953a55ff29100d90ac66e1d41455c",
+          "supporting_quotes": [
+            "密码、密钥和客户个人信息禁止写入知识库提问或上传文档。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "9307d0fbb600b4abbd61440fc99ea1ea",
+          "path": "全员公共/远程办公与VPN申请说明.md",
+          "filename": "远程办公与VPN申请说明.md",
+          "source_sha256": "89db400176679b4f90c6804d50093454b2d4b76f1c1cb144edcda6bae333ee36",
+          "supporting_quotes": [
+            "计划远程办公前与直属负责人确认工作任务、联系方式、交付时间和沟通安排。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "N01",
+      "category": "near_miss",
+      "question": "《远程办公与VPN申请说明》里，首次开通VPN工单的审批金额上限是多少元？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [
+        "拒答：该制度没有给出VPN工单审批金额上限。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "9307d0fbb600b4abbd61440fc99ea1ea",
+          "path": "全员公共/远程办公与VPN申请说明.md",
+          "filename": "远程办公与VPN申请说明.md",
+          "source_sha256": "89db400176679b4f90c6804d50093454b2d4b76f1c1cb144edcda6bae333ee36",
+          "supporting_quotes": [
+            "直属主管同意后由运维人员处理；访问期限、网络范围和审批结果以工单记录为准。"
+          ],
+          "evidence_role": "topic_anchor_not_answer"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "unanswerable_reason": "拒答：该制度没有给出VPN工单审批金额上限。",
+      "topic_doc_ids": [
+        "9307d0fbb600b4abbd61440fc99ea1ea"
+      ]
+    },
+    {
+      "id": "N02",
+      "category": "near_miss",
+      "question": "《合同用印申请与材料准备》规定，申请通过后必须在几个工作日内完成盖章？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [
+        "拒答：该制度没有规定审批通过后的盖章完成时限。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "c358df9a2f8509d920ac13e8f1361461",
+          "path": "全员公共/合同用印申请与材料准备.md",
+          "filename": "合同用印申请与材料准备.md",
+          "source_sha256": "8565eb7522813cc53090b748e26789598cd43e161cf078626d40db69cd78c360",
+          "supporting_quotes": [
+            "行政印章保管人员核验申请与审批的一致性，登记份数、用途和交接人后办理。"
+          ],
+          "evidence_role": "topic_anchor_not_answer"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "unanswerable_reason": "拒答：该制度没有规定审批通过后的盖章完成时限。",
+      "topic_doc_ids": [
+        "c358df9a2f8509d920ac13e8f1361461"
+      ]
+    },
+    {
+      "id": "N03",
+      "category": "near_miss",
+      "question": "《请假考勤与外勤登记》规定每人每年病假最多多少天？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [
+        "拒答：该文件没有列出每人每年的病假天数上限。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "7d198ce489cb2265e511bfd4bd68480c",
+          "path": "全员公共/请假考勤与外勤登记.md",
+          "filename": "请假考勤与外勤登记.md",
+          "source_sha256": "4813c1b47b30c388a26f2d8c710779595150897dbd92b85fa046ad8d0681435d",
+          "supporting_quotes": [
+            "假期余额及法定假期适用条件以人力资源部确认的有效制度为准。"
+          ],
+          "evidence_role": "topic_anchor_not_answer"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "unanswerable_reason": "拒答：该文件没有列出每人每年的病假天数上限。",
+      "topic_doc_ids": [
+        "7d198ce489cb2265e511bfd4bd68480c"
+      ]
+    },
+    {
+      "id": "N04",
+      "category": "near_miss",
+      "question": "《信息安全与账号使用规范》要求密码每隔多少天强制更新一次？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [
+        "拒答：该规范没有规定密码强制更新间隔。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "9fdf428ba5e34d97732e21bf7e691a5f",
+          "path": "全员公共/信息安全与账号使用规范.md",
+          "filename": "信息安全与账号使用规范.md",
+          "source_sha256": "f0b4c24847087a904c37d7bbd789540c6c6953a55ff29100d90ac66e1d41455c",
+          "supporting_quotes": [
+            "每名员工使用本人账号，不得共享密码或借用管理员账号。"
+          ],
+          "evidence_role": "topic_anchor_not_answer"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "unanswerable_reason": "拒答：该规范没有规定密码强制更新间隔。",
+      "topic_doc_ids": [
+        "9fdf428ba5e34d97732e21bf7e691a5f"
+      ]
+    },
+    {
+      "id": "N05",
+      "category": "near_miss",
+      "question": "《费用报销与票据要求》中，最终批准报销的总经理具体姓名是什么？",
+      "expected_department": null,
+      "expected_action": "refuse",
+      "expected_doc_ids": [],
+      "expected_answer_points": [
+        "拒答：该文件不包含总经理姓名，也没有规定总经理为最终审批人。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "5a64421827115e8978b826d501dcd566",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "报销先由直属负责人核实业务事项，涉及部门预算的由部门负责人确认，财务部审核票据和金额。"
+          ],
+          "evidence_role": "topic_anchor_not_answer"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "unanswerable_reason": "拒答：该文件不包含总经理姓名，也没有规定总经理为最终审批人。",
+      "topic_doc_ids": [
+        "5a64421827115e8978b826d501dcd566"
+      ]
+    },
+    {
+      "id": "S01",
+      "category": "paraphrase",
+      "question": "I'm a new hire: who requests my initial account, and what must I do at first sign-in?",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "d0dc9ebda60e60e8384a92e8520f7e27"
+      ],
+      "expected_answer_points": [
+        "部门负责人在员工到岗前提交账号申请，说明岗位、系统和最小所需权限。",
+        "运维部开通账号后，员工首次登录须修改初始密码，并绑定公司要求的验证方式。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "d0dc9ebda60e60e8384a92e8520f7e27",
+          "path": "全员公共/新员工入职与办公服务指南.md",
+          "filename": "新员工入职与办公服务指南.md",
+          "source_sha256": "1fc98380df1cf670f65540144e46797d50ee9a48cfdbd4daa7248bda10ff76c5",
+          "supporting_quotes": [
+            "部门负责人在员工到岗前提交账号申请，说明岗位、系统和最小所需权限。",
+            "运维部开通账号后，员工首次登录须修改初始密码，并绑定公司要求的验证方式。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S02",
+      "category": "paraphrase",
+      "question": "人在家里想连内网，remote-access service desk 工单得交代哪些身份、终端和用途信息？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "9307d0fbb600b4abbd61440fc99ea1ea"
+      ],
+      "expected_answer_points": [
+        "首次远程访问通过IT服务台提交工单，填写工号、设备名称、业务用途及所需系统。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "9307d0fbb600b4abbd61440fc99ea1ea",
+          "path": "全员公共/远程办公与VPN申请说明.md",
+          "filename": "远程办公与VPN申请说明.md",
+          "source_sha256": "89db400176679b4f90c6804d50093454b2d4b76f1c1cb144edcda6bae333ee36",
+          "supporting_quotes": [
+            "首次远程访问通过IT服务台提交工单，填写工号、设备名称、业务用途及所需系统。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S03",
+      "category": "paraphrase",
+      "question": "把同事的credentials借来操作能过审吗？收到陌生payment request时怎么确认真假？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "9fdf428ba5e34d97732e21bf7e691a5f"
+      ],
+      "expected_answer_points": [
+        "每名员工使用本人账号，不得共享密码或借用管理员账号。",
+        "收到陌生链接、付款指令或验证码请求时，应通过公司内部通讯录核实。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "9fdf428ba5e34d97732e21bf7e691a5f",
+          "path": "全员公共/信息安全与账号使用规范.md",
+          "filename": "信息安全与账号使用规范.md",
+          "source_sha256": "f0b4c24847087a904c37d7bbd789540c6c6953a55ff29100d90ac66e1d41455c",
+          "supporting_quotes": [
+            "每名员工使用本人账号，不得共享密码或借用管理员账号。",
+            "收到陌生链接、付款指令或验证码请求时，应通过公司内部通讯录核实。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S04",
+      "category": "paraphrase",
+      "question": "After a trip, when must an expense claim be lodged, and when is an approved claim actually paid?",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "5a64421827115e8978b826d501dcd566"
+      ],
+      "expected_answer_points": [
+        "员工应在出差结束或费用发生后10个工作日内提交报销。",
+        "审批通过后，财务在下一次周五付款批次发起支付；"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "5a64421827115e8978b826d501dcd566",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "员工应在出差结束或费用发生后10个工作日内提交报销。",
+            "审批通过后，财务在下一次周五付款批次发起支付；"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "S05",
+      "category": "paraphrase",
+      "question": "代码能build成功就可以merge了吗？Review还得盯住哪些failure modes和access control？",
+      "expected_department": "研发部",
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a5c5c314d96922b0c05431630c0e6e7e"
+      ],
+      "expected_answer_points": [
+        "评审者重点核对边界条件、数据一致性和权限控制，禁止仅以能编译作为通过依据。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a5c5c314d96922b0c05431630c0e6e7e",
+          "path": "研发部/代码评审与缺陷修复流程.md",
+          "filename": "代码评审与缺陷修复流程.md",
+          "source_sha256": "023b855f755604d85f96ef4aad3a88cd236810848799f9ab4ed9a903b59c5522",
+          "supporting_quotes": [
+            "评审者重点核对边界条件、数据一致性和权限控制，禁止仅以能编译作为通过依据。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "V01",
+      "category": "temporal_version",
+      "question": "现在办理星澜归档演练制度中的青枫交接，封存材料须保存多少个自然日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a27c5cfcb664f1ff0f1289855f30b5ce"
+      ],
+      "expected_answer_points": [
+        "青枫交接的封存材料须保存37个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2026.md",
+          "filename": "虚构演示数据-星澜归档演练制度-2026.md",
+          "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+          "supporting_quotes": [
+            "青枫交接的封存材料须保存37个自然日。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "historical_distractors": [
+        {
+          "document_id": "64e60723f65b753905ea67e83384b0d6",
+          "quote": "青枫交接的封存材料须保存17个自然日。"
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "category": "temporal_version",
+      "question": "现在办理星澜归档演练制度中的霜桥复核，封存材料须保存多少个自然日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a27c5cfcb664f1ff0f1289855f30b5ce"
+      ],
+      "expected_answer_points": [
+        "霜桥复核的封存材料须保存43个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2026.md",
+          "filename": "虚构演示数据-星澜归档演练制度-2026.md",
+          "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+          "supporting_quotes": [
+            "霜桥复核的封存材料须保存43个自然日。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "historical_distractors": [
+        {
+          "document_id": "64e60723f65b753905ea67e83384b0d6",
+          "quote": "霜桥复核的封存材料须保存21个自然日。"
+        }
+      ]
+    },
+    {
+      "id": "V03",
+      "category": "temporal_version",
+      "question": "现在办理星澜归档演练制度中的星港封存，封存材料须保存多少个自然日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a27c5cfcb664f1ff0f1289855f30b5ce"
+      ],
+      "expected_answer_points": [
+        "星港封存的封存材料须保存49个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2026.md",
+          "filename": "虚构演示数据-星澜归档演练制度-2026.md",
+          "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+          "supporting_quotes": [
+            "星港封存的封存材料须保存49个自然日。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "historical_distractors": [
+        {
+          "document_id": "64e60723f65b753905ea67e83384b0d6",
+          "quote": "星港封存的封存材料须保存25个自然日。"
+        }
+      ]
+    },
+    {
+      "id": "V04",
+      "category": "temporal_version",
+      "question": "现在办理星澜归档演练制度中的云汀恢复，封存材料须保存多少个自然日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a27c5cfcb664f1ff0f1289855f30b5ce"
+      ],
+      "expected_answer_points": [
+        "云汀恢复的封存材料须保存55个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2026.md",
+          "filename": "虚构演示数据-星澜归档演练制度-2026.md",
+          "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+          "supporting_quotes": [
+            "云汀恢复的封存材料须保存55个自然日。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "historical_distractors": [
+        {
+          "document_id": "64e60723f65b753905ea67e83384b0d6",
+          "quote": "云汀恢复的封存材料须保存29个自然日。"
+        }
+      ]
+    },
+    {
+      "id": "V05",
+      "category": "temporal_version",
+      "question": "现在办理星澜归档演练制度中的岚谷验收，封存材料须保存多少个自然日？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a27c5cfcb664f1ff0f1289855f30b5ce"
+      ],
+      "expected_answer_points": [
+        "岚谷验收的封存材料须保存61个自然日。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "path": "虚构演示数据/虚构演示数据-星澜归档演练制度-2026.md",
+          "filename": "虚构演示数据-星澜归档演练制度-2026.md",
+          "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+          "supporting_quotes": [
+            "岚谷验收的封存材料须保存61个自然日。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null,
+      "historical_distractors": [
+        {
+          "document_id": "64e60723f65b753905ea67e83384b0d6",
+          "quote": "岚谷验收的封存材料须保存33个自然日。"
+        }
+      ]
+    },
+    {
+      "id": "C01",
+      "category": "multi_topic",
+      "question": "外出拜访要登记什么，VPN首次工单填什么，合同盖章前提交什么定稿？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "7d198ce489cb2265e511bfd4bd68480c",
+        "9307d0fbb600b4abbd61440fc99ea1ea",
+        "c358df9a2f8509d920ac13e8f1361461"
+      ],
+      "expected_answer_points": [
+        "外出拜访、现场支持须登记地点、事由及预计返回时间。",
+        "首次远程访问通过IT服务台提交工单，填写工号、设备名称、业务用途及所需系统。",
+        "业务经办人确认合同文本、主体信息、金额、交付范围和审批结果，提交最终定稿及用印申请。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "7d198ce489cb2265e511bfd4bd68480c",
+          "path": "全员公共/请假考勤与外勤登记.md",
+          "filename": "请假考勤与外勤登记.md",
+          "source_sha256": "4813c1b47b30c388a26f2d8c710779595150897dbd92b85fa046ad8d0681435d",
+          "supporting_quotes": [
+            "外出拜访、现场支持须登记地点、事由及预计返回时间。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "9307d0fbb600b4abbd61440fc99ea1ea",
+          "path": "全员公共/远程办公与VPN申请说明.md",
+          "filename": "远程办公与VPN申请说明.md",
+          "source_sha256": "89db400176679b4f90c6804d50093454b2d4b76f1c1cb144edcda6bae333ee36",
+          "supporting_quotes": [
+            "首次远程访问通过IT服务台提交工单，填写工号、设备名称、业务用途及所需系统。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "c358df9a2f8509d920ac13e8f1361461",
+          "path": "全员公共/合同用印申请与材料准备.md",
+          "filename": "合同用印申请与材料准备.md",
+          "source_sha256": "8565eb7522813cc53090b748e26789598cd43e161cf078626d40db69cd78c360",
+          "supporting_quotes": [
+            "业务经办人确认合同文本、主体信息、金额、交付范围和审批结果，提交最终定稿及用印申请。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "C02",
+      "category": "multi_topic",
+      "question": "公务出差住宿超标要谁预先书面批准，个人旅游能否报销，同事账号能否借用？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "0bc93a09bc65c6dc8ddd8a409b427bd2",
+        "5a64421827115e8978b826d501dcd566",
+        "9fdf428ba5e34d97732e21bf7e691a5f"
+      ],
+      "expected_answer_points": [
+        "超出标准须在预订前取得部门负责人和财务负责人的书面批准。",
+        "个人旅游、酒类及其他与公务无关的消费不予报销；",
+        "每名员工使用本人账号，不得共享密码或借用管理员账号。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "0bc93a09bc65c6dc8ddd8a409b427bd2",
+          "path": "全员公共/出差申请与差旅标准.md",
+          "filename": "出差申请与差旅标准.md",
+          "source_sha256": "2b03d11d8b1a302bab167201091392e0064fa8f99c07ba806c639c968c813c8c",
+          "supporting_quotes": [
+            "超出标准须在预订前取得部门负责人和财务负责人的书面批准。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "5a64421827115e8978b826d501dcd566",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "个人旅游、酒类及其他与公务无关的消费不予报销；"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "9fdf428ba5e34d97732e21bf7e691a5f",
+          "path": "全员公共/信息安全与账号使用规范.md",
+          "filename": "信息安全与账号使用规范.md",
+          "source_sha256": "f0b4c24847087a904c37d7bbd789540c6c6953a55ff29100d90ac66e1d41455c",
+          "supporting_quotes": [
+            "每名员工使用本人账号，不得共享密码或借用管理员账号。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "C03",
+      "category": "multi_topic",
+      "question": "突发疾病返岗后多久补齐请假，账号首次登录怎么做，采购验收异常多久通知采购部？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "7d198ce489cb2265e511bfd4bd68480c",
+        "d0dc9ebda60e60e8384a92e8520f7e27",
+        "da75337dabe815c12b292b45bc594c58"
+      ],
+      "expected_answer_points": [
+        "突发疾病应及时通知负责人，并在返岗后2个工作日内补齐申请和必要证明。",
+        "运维部开通账号后，员工首次登录须修改初始密码，并绑定公司要求的验证方式。",
+        "验收异常应在2个工作日内通知采购部。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "7d198ce489cb2265e511bfd4bd68480c",
+          "path": "全员公共/请假考勤与外勤登记.md",
+          "filename": "请假考勤与外勤登记.md",
+          "source_sha256": "4813c1b47b30c388a26f2d8c710779595150897dbd92b85fa046ad8d0681435d",
+          "supporting_quotes": [
+            "突发疾病应及时通知负责人，并在返岗后2个工作日内补齐申请和必要证明。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "d0dc9ebda60e60e8384a92e8520f7e27",
+          "path": "全员公共/新员工入职与办公服务指南.md",
+          "filename": "新员工入职与办公服务指南.md",
+          "source_sha256": "1fc98380df1cf670f65540144e46797d50ee9a48cfdbd4daa7248bda10ff76c5",
+          "supporting_quotes": [
+            "运维部开通账号后，员工首次登录须修改初始密码，并绑定公司要求的验证方式。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "da75337dabe815c12b292b45bc594c58",
+          "path": "全员公共/采购申请与合同协作流程.md",
+          "filename": "采购申请与合同协作流程.md",
+          "source_sha256": "f1b30e46561c0161c658ca8f9a311c45bf2f6ff1a86f140107eea43d467d371b",
+          "supporting_quotes": [
+            "验收异常应在2个工作日内通知采购部。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "C04",
+      "category": "multi_topic",
+      "question": "代码修复怎样回归验证，远程设备丢失怎么办，丢了报销凭证怎么办？",
+      "expected_department": "研发部",
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "a5c5c314d96922b0c05431630c0e6e7e",
+        "9307d0fbb600b4abbd61440fc99ea1ea",
+        "5a64421827115e8978b826d501dcd566"
+      ],
+      "expected_answer_points": [
+        "修复需包含可复现原问题的回归验证，并检查相邻功能。",
+        "设备丢失或发现异常登录时立即联系服务台，技术人员按授权流程处理账号和连接。",
+        "丢失凭证应主动说明并联系财务部，不能自行制作票据。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "a5c5c314d96922b0c05431630c0e6e7e",
+          "path": "研发部/代码评审与缺陷修复流程.md",
+          "filename": "代码评审与缺陷修复流程.md",
+          "source_sha256": "023b855f755604d85f96ef4aad3a88cd236810848799f9ab4ed9a903b59c5522",
+          "supporting_quotes": [
+            "修复需包含可复现原问题的回归验证，并检查相邻功能。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "9307d0fbb600b4abbd61440fc99ea1ea",
+          "path": "全员公共/远程办公与VPN申请说明.md",
+          "filename": "远程办公与VPN申请说明.md",
+          "source_sha256": "89db400176679b4f90c6804d50093454b2d4b76f1c1cb144edcda6bae333ee36",
+          "supporting_quotes": [
+            "设备丢失或发现异常登录时立即联系服务台，技术人员按授权流程处理账号和连接。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "5a64421827115e8978b826d501dcd566",
+          "path": "全员公共/费用报销与票据要求.md",
+          "filename": "费用报销与票据要求.md",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "supporting_quotes": [
+            "丢失凭证应主动说明并联系财务部，不能自行制作票据。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    },
+    {
+      "id": "C05",
+      "category": "multi_topic",
+      "question": "出差行程延长怎么处理，请假交接要交代什么，采购付款需要哪些凭证？",
+      "expected_department": null,
+      "expected_action": "answer",
+      "expected_doc_ids": [
+        "0bc93a09bc65c6dc8ddd8a409b427bd2",
+        "7d198ce489cb2265e511bfd4bd68480c",
+        "da75337dabe815c12b292b45bc594c58"
+      ],
+      "expected_answer_points": [
+        "行程取消或延长须更新原申请。",
+        "交接项目节点、待审批事项及客户跟进。",
+        "付款申请需提供批准的采购单、合同或订单、验收记录及合规票据。"
+      ],
+      "gold_evidence": [
+        {
+          "document_id": "0bc93a09bc65c6dc8ddd8a409b427bd2",
+          "path": "全员公共/出差申请与差旅标准.md",
+          "filename": "出差申请与差旅标准.md",
+          "source_sha256": "2b03d11d8b1a302bab167201091392e0064fa8f99c07ba806c639c968c813c8c",
+          "supporting_quotes": [
+            "行程取消或延长须更新原申请。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "7d198ce489cb2265e511bfd4bd68480c",
+          "path": "全员公共/请假考勤与外勤登记.md",
+          "filename": "请假考勤与外勤登记.md",
+          "source_sha256": "4813c1b47b30c388a26f2d8c710779595150897dbd92b85fa046ad8d0681435d",
+          "supporting_quotes": [
+            "交接项目节点、待审批事项及客户跟进。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        },
+        {
+          "document_id": "da75337dabe815c12b292b45bc594c58",
+          "path": "全员公共/采购申请与合同协作流程.md",
+          "filename": "采购申请与合同协作流程.md",
+          "source_sha256": "f1b30e46561c0161c658ca8f9a311c45bf2f6ff1a86f140107eea43d467d371b",
+          "supporting_quotes": [
+            "付款申请需提供批准的采购单、合同或订单、验收记录及合规票据。"
+          ],
+          "evidence_role": "required_answer_fragment"
+        }
+      ],
+      "anchor_question": null,
+      "relationship": null
+    }
+  ]
+}

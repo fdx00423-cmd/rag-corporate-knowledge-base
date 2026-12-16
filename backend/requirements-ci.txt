@@ -1,0 +1,5 @@
+-r requirements.txt
+# Run function-style tests separately from unittest discovery.
+pytest>=8,<10
+# Provides PYTHON_DOTENV_DISABLED for the isolated test subprocesses.
+python-dotenv>=1.2,<2

@@ -1,0 +1,210 @@
+{
+  "baseline": "b97671b",
+  "capture": "isolated SQL clones of the original indexed collections, same configuration, new HTTP requests",
+  "cases": [
+    {
+      "id": "S03",
+      "original_question": "合同用印前需要准备哪些材料？",
+      "resolved_question": "合同用印前需要准备哪些材料？",
+      "asked_fields": [
+        {
+          "question": "合同用印前需要准备哪些材料？",
+          "name": "用印与交接",
+          "scope": "fc0c4b8a2608576cb37a4d169bf2ca24",
+          "missing": false
+        }
+      ],
+      "source_type": "broad_document_heading",
+      "label_basis": "标题「用印与交接」仅以「用印」与问句重叠，问句未直接提该标题。",
+      "broad_headings": true,
+      "candidates": {
+        "alternatives": {
+          "entries": 8,
+          "selectable_chunks": 8,
+          "spans": 20
+        },
+        "before": {
+          "entries": 1,
+          "selectable_chunks": 1,
+          "spans": 2
+        },
+        "after": {
+          "entries": 2,
+          "selectable_chunks": 1,
+          "spans": 1
+        }
+      },
+      "frozen_source_comparison": [
+        {
+          "quote": "最终定稿及用印申请",
+          "filename": "合同用印申请与材料准备.md",
+          "document_id": "fc0c4b8a2608576cb37a4d169bf2ca24",
+          "source_sha256": "8565eb7522813cc53090b748e26789598cd43e161cf078626d40db69cd78c360",
+          "alternatives": true,
+          "before": true,
+          "after": false
+        }
+      ],
+      "discarded_correct": true,
+      "raw_segments": [],
+      "raw_model_output": "{\"segments\":[]}",
+      "same_shape_relevant_fields": 1,
+      "shape_basis": "同一文档只有一处直接列出用印前定稿及申请的材料要求。后续用印与交接是另一流程阶段，并非并列同形态字段。",
+      "final_action": "refuse",
+      "reasons": [
+        "missing_evidence",
+        "incomplete_coverage",
+        "zero_coverage"
+      ],
+      "old_reasons": [
+        "missing_evidence",
+        "incomplete_coverage",
+        "zero_coverage"
+      ],
+      "original_sse_sha256": "3ae6a7388ecfc956944c6a4161cf1eda5a5edf8a243f9b4eab15605869ef679b",
+      "replay_sse_sha256": "df954ddabc247a5b1ef0492b6d21c516da1ca1925408555a5e7fbedbdd8862b9"
+    },
+    {
+      "id": "F05",
+      "original_question": "另外报销发票有哪些要求？",
+      "resolved_question": "报销发票有哪些要求？",
+      "asked_fields": [
+        {
+          "question": "报销发票有哪些要求？",
+          "name": "不予报销与咨询",
+          "scope": null,
+          "missing": false
+        }
+      ],
+      "source_type": "broad_document_heading",
+      "label_basis": "重写后问句「报销发票有哪些要求？」仅与标题「不予报销与咨询」共享「报销」。",
+      "broad_headings": true,
+      "candidates": {
+        "alternatives": {
+          "entries": 10,
+          "selectable_chunks": 10,
+          "spans": 40
+        },
+        "before": {
+          "entries": 1,
+          "selectable_chunks": 1,
+          "spans": 3
+        },
+        "after": {
+          "entries": 2,
+          "selectable_chunks": 1,
+          "spans": 1
+        }
+      },
+      "frozen_source_comparison": [
+        {
+          "quote": "真实有效的发票",
+          "filename": "费用报销与票据要求.md",
+          "document_id": "e91d8cc0129970491cf3277f3af07bae",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "alternatives": true,
+          "before": true,
+          "after": false
+        },
+        {
+          "quote": "发票抬头、纳税人识别号以公司财务系统公布的信息为准",
+          "filename": "费用报销与票据要求.md",
+          "document_id": "e91d8cc0129970491cf3277f3af07bae",
+          "source_sha256": "568393fd57b67cdbd490ea6a83dce21e4586bd637c52ceb972a85ae3e292c9d7",
+          "alternatives": true,
+          "before": true,
+          "after": false
+        }
+      ],
+      "discarded_correct": true,
+      "raw_segments": [],
+      "raw_model_output": "{\"segments\": []}",
+      "same_shape_relevant_fields": 1,
+      "shape_basis": "同一文档的真实发票与抬头税号是发票要求的两个要点，合属一个所问字段。「不予报销与咨询」不是并列发票字段。",
+      "final_action": "refuse",
+      "reasons": [
+        "missing_evidence",
+        "incomplete_coverage",
+        "zero_coverage"
+      ],
+      "old_reasons": [
+        "missing_evidence",
+        "incomplete_coverage",
+        "zero_coverage"
+      ],
+      "original_sse_sha256": "3c922b643c8279086a2a967ee440092128a14991f313760491028e7f695941a6",
+      "replay_sse_sha256": "942e7b221d80f27ad22a8466ad1dcbc6adb87c2fd74e0dc582b380c452d3ad04"
+    },
+    {
+      "id": "V02",
+      "original_question": "现在办理星澜归档演练制度中的霜桥复核，封存材料须保存多少个自然日？",
+      "resolved_question": "现在办理星澜归档演练制度中的霜桥复核，封存材料须保存多少个自然日？",
+      "asked_fields": [
+        {
+          "question": "现在办理星澜归档演练制度中的霜桥复核",
+          "name": "第17节 霜桥复核 · 材料目录辅助检查",
+          "scope": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "missing": false
+        },
+        {
+          "question": "封存材料须保存多少个自然日",
+          "name": "第33节 星港封存 · 材料目录辅助检查",
+          "scope": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "missing": false
+        }
+      ],
+      "source_type": "broad_document_heading",
+      "label_basis": "第17节标题由仅含制度、环节的前半句获得；同分时又以候选原句重叠决定。第33节标题由后半句的「封存」「材料」重叠获得，且标题实际对应星港封存。",
+      "broad_headings": true,
+      "candidates": {
+        "alternatives": {
+          "entries": 6,
+          "selectable_chunks": 6,
+          "spans": 26
+        },
+        "before": {
+          "entries": 6,
+          "selectable_chunks": 6,
+          "spans": 14
+        },
+        "after": {
+          "entries": 6,
+          "selectable_chunks": 6,
+          "spans": 14
+        }
+      },
+      "frozen_source_comparison": [
+        {
+          "quote": "霜桥复核的封存材料须保存43个自然日。",
+          "filename": "虚构演示数据-星澜归档演练制度-2026.md",
+          "document_id": "a27c5cfcb664f1ff0f1289855f30b5ce",
+          "source_sha256": "e9c97e5d1c7939aaec1434a74c2ef44fe46b08b78bc22983d33152ee9c5488ba",
+          "alternatives": true,
+          "before": true,
+          "after": true
+        }
+      ],
+      "discarded_correct": false,
+      "raw_segments": [
+        {
+          "citations": [
+            1
+          ],
+          "span": 2
+        }
+      ],
+      "raw_model_output": "{\"segments\": [{\"citations\": [1], \"span\": 2}]}",
+      "same_shape_relevant_fields": 1,
+      "shape_basis": "同一来源的霜桥复核只有「封存正式要求」给出该保存期限，以自然日计。两个被推断的目录辅助标题都不是该主体的并列自然日字段。",
+      "final_action": "refuse",
+      "reasons": [
+        "field_mismatch"
+      ],
+      "old_reasons": [
+        "field_mismatch"
+      ],
+      "original_sse_sha256": "70872826b90f9070606546b5e138a766c8a16be20844c9fde59c288a796a6cbc",
+      "replay_sse_sha256": "8062eae4f4388d28eaddbfb91fa8a966215732b8e6309688d3741f48bc27b02e"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+services:
+  backend:
+    build:
+      dockerfile: deploy/backend.uv.Dockerfile
+      network: host
